@@ -27,9 +27,9 @@ Custom domain is available for paid plans. To set it up:
 
 ## HTTPS Support
 
-HTTPS is supported for all paid plans. If you are visiting your developer hub for the first time after setting up the custom domain, then it might take a few seconds for the SSL certificate to be created. After that, the website will load at normal speed.
+Your custom domain is always served over HTTPS. The first visit after you set up the custom domain can take a few seconds while its SSL certificate is created. After that, the website loads at normal speed.
 
-If you are using CloudFlare, or any other hosting service which provides HTTPS for your custom domain out-of-the-box, then you may switch off **Generate SSL certificate** in Project Settings → **Hosting & Domain**.
+If Cloudflare proxies your custom domain, set its SSL/TLS encryption mode to **Full**. In **Flexible** mode your docs are caught in a redirect loop and never load.
 
 ## Site Verification
 
