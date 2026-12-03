@@ -25,7 +25,7 @@ The dashboard helps your teammates find upcoming items as fast as possible. Its 
 
 Two more tabs sit next to Overview:
 
-- **Analytics**: [search analytics](../search-analytics.md). Understand how readers are using your search bar, and whether they are finding what they're looking for.
+- **Search analytics**: understand how readers are using your search bar, and whether they are finding what they're looking for. See [search analytics](../search-analytics.md).
 - **Feedback**: read and analyse [feedback](../feedback.md) trends on your pages.
 
 ## How to get to the Dashboard?

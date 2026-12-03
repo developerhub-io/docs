@@ -40,7 +40,7 @@ Next to the top terms with no results, **Fix with AI Agent** opens the [AI Agent
 
 ## Where is Search Analytics?
 
-You can find your Search Analytics in your [Dashboard](collaboration/dashboard.md). In the editor top navigation, open the scope picker, choose **Dashboard**, then open the **Analytics** tab.
+You can find your Search Analytics in your [Dashboard](collaboration/dashboard.md). In the editor top navigation, open the scope picker, choose **Dashboard**, then open the **Search analytics** tab.
 
 ## Troubleshooting Analytics
 
