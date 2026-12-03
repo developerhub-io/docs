@@ -86,7 +86,7 @@ To create one:
 
 The panel then shows ready-made setups for Claude Code, Codex and other clients. Each sends the key as an `Authorization: Bearer <key>` header and skips the browser sign-in.
 
-A key's tools cannot be changed later: create a new key and revoke the old one. A tool you switched off still shows in the AI client, but is refused. Changing or resetting your password revokes all your keys. To stop a key before it expires, click **Revoke** beside it.
+A key's tools cannot be changed later: create a new key and revoke the old one. A tool added to the server after you create a key is switched on in it. A tool you switched off still shows in the AI client, but is refused. Changing or resetting your password revokes all your keys. To stop a key before it expires, click **Revoke** beside it.
 
 ## What an agent can do
 
@@ -269,6 +269,14 @@ Brings a deleted page back as it was, at the bottom of its section. Needs the pu
 {% /row %}
 {% row %}
 {% cell colwidth=[273] %}
+`upload_image`
+{% /cell %}
+{% cell %}
+Adds an image file from the agent's machine to the [Image Library](../../image-library.md), to show on a page. See [adding images](#adding-images).
+{% /cell %}
+{% /row %}
+{% row %}
+{% cell colwidth=[273] %}
 `edit_api_reference`
 {% /cell %}
 {% cell %}
@@ -355,6 +363,12 @@ An agent can unpublish your only published version, and that takes your docs sit
 Page bodies are [Markdoc](../../github-sync/markdoc-format.md) in %product%'s own dialect, which is not interchangeable with generic Markdoc. An agent writing from general knowledge produces something that saves but is wrong: custom blocks decay into literal text, and links with no text disappear.
 
 The server carries the answer with it. `get_markdoc_syntax` returns the dialect reference with a worked example of every block, and `validate_markdoc` reports what a body would lose before anything is written. When an agent edits your pages from a Git repository instead, the [Agent Skills](../../github-sync/write-markdoc-with-ai.md) teach it the same dialect.
+
+## Adding images
+
+`upload_image` adds an image file from the agent's machine to the project's [Image Library](../../image-library.md), ready to show on a page. The agent uploads the file itself with a command such as `curl`, so it needs a shell that can reach Amazon S3. An AI client without one, such as a chat app, cannot add images: add them in the editor instead.
+
+An image already on the web needs no upload, since a page can show it by its address.
 
 ## Analytics and feedback
 
