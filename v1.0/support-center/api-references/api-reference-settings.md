@@ -23,14 +23,16 @@ The **Show API Playground** toggle, in the API Playground card, enables the [API
 
 ## Show Content-Type Header
 
-For operations (OAS3 only) that have request body, turning on **Show Content-Type header** shows a header in the example defining the content-type. For example:
+For operations (OAS3 only) that have request body, turning on **Show Content-Type header** shows a header in every request example defining the content-type. For example:
 
 ```bash
 curl --request POST \
- --url https://api.developerhub.io/api/v1/version/{versionId}/reference \
- --header "Content-Type: application/json" # <--- This line would be added 
- --form "file=@{file}"
+ --url https://api.example.com/pets \
+ --header 'Content-Type: application/json' \
+ --data '{"name": "Rex"}'
 ```
+
+When it is off, an example still shows the header where the request needs it to be sent as the right type. File uploads never show it, since the library adds it itself.
 
 ## Show Accept Header
 
