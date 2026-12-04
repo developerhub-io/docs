@@ -17,7 +17,7 @@ paths:
       summary: Get page by slug
       description: >
         Get a page by slugs and read its content in
-        [Markdoc](https://docs.developerhub.io/support-center/exporting-documentation#markdoc)
+        [Markdoc](/support-center/exporting-documentation#markdoc)
 
         or a derived format. Rate limit: 60 in 1 minute.
 
@@ -102,7 +102,7 @@ paths:
       summary: Read page
       description: >-
         Read a page including its content in
-        [Markdoc](https://docs.developerhub.io/support-center/exporting-documentation#markdoc) or a
+        [Markdoc](/support-center/exporting-documentation#markdoc) or a
         derived format. Rate limit: 600 in 1 minute.
       operationId: read_page
       parameters:
@@ -155,7 +155,14 @@ paths:
       tags:
         - Page
       summary: Update a page
-      description: 'Updates a page title, slug or draft contents. Rate limit: 10800 in 1 hour.'
+      description: >-
+        Updates a page title, slug or draft contents, and moves the page or hides it from the index.
+        Send only the fields to change. Moving or hiding a page alone does not change its draft or
+        add to its history. A page moved under another page brings the pages under it along. Hiding
+        the page, or moving it under or out from under a hidden page or category, needs the
+        `page.publish` permission. Requests that move or hide pages in one documentation section
+        run one at a time: one that waits longer than 20 seconds for the others answers 429, and
+        can be sent again. Rate limit: 10800 in 1 hour.
       operationId: update_page
       parameters:
         - name: id
@@ -184,7 +191,7 @@ paths:
                   type: string
                   description: >-
                     Draft contents of the page in [Markdoc
-                    format](https://docs.developerhub.io/support-center/exporting-documentation#markdoc)
+                    format](/support-center/exporting-documentation#markdoc)
                   example: |
                     Let's start here
 
@@ -194,6 +201,42 @@ paths:
                     {% callout type="info" title="Note" %}
                     Content is written in Markdoc.
                     {% /callout %}
+                parentId:
+                  type:
+                    - integer
+                    - 'null'
+                  description: >-
+                    ID of a page in the same documentation section to move this page under. Null
+                    moves it to the top level of the documentation. Only null can go with
+                    `categoryTitle`, which then decides. When `position` is not given, a page moved
+                    to a new parent goes last.
+                  example: 86120
+                position:
+                  type: integer
+                  minimum: 0
+                  description: >-
+                    Where the page goes among its parent's items in the index, counted from 0. The
+                    items are the parent's pages, categories, links, labels and separators, in the
+                    order the editor's sidebar shows them, hidden and unpublished ones included. A position past the last item places it last.
+                    Without `parentId` or `categoryTitle`, the page moves among its current
+                    siblings. Asking for the place the page already has changes nothing.
+                  example: 0
+                hideFromIndex:
+                  type: boolean
+                  description: >-
+                    True to [hide the page from the
+                    index](/support-center/hidden-pages): it stays
+                    reachable by its address and through links, but readers do not see it in the
+                    index or in search. Changing it needs the `page.publish` permission.
+                  example: false
+                categoryTitle:
+                  type: string
+                  description: >-
+                    To move the page into a category, the title of a category in the same
+                    documentation section (case insensitive). When two categories have the title,
+                    the page goes into the first in the index, unless it is already in one of them:
+                    then it stays there. Not with a `parentId` other than null.
+                  example: Installation
                 message:
                   type: string
                   description: Page history message
@@ -212,6 +255,12 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/Page'
+        '400':
+          description: General Exception
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
         '403':
           description: Access denied
           content:
@@ -278,8 +327,11 @@ paths:
         - Page
       summary: Create a page
       description: >-
-        Creates a page with draft contents. To insert in a pre-existing category, set the
-        `categoryTitle`. Rate limit: 10800 in 1 hour.
+        Creates a page with draft contents. The page starts unpublished. It goes last at the top
+        level of the documentation, unless `parentId` or `categoryTitle` places it under a page or
+        a category, and `position` places it among that parent's items. Creates in one
+        documentation section run one at a time: one that waits longer than 20 seconds for the
+        others answers 429, and can be sent again. Rate limit: 10800 in 1 hour.
       operationId: create_page
       parameters:
         - name: id
@@ -308,7 +360,7 @@ paths:
                   type: string
                   description: >-
                     Draft contents of the page in [Markdoc
-                    format](https://docs.developerhub.io/support-center/exporting-documentation#markdoc)
+                    format](/support-center/exporting-documentation#markdoc)
                   example: |
                     Let's start here
 
@@ -322,8 +374,36 @@ paths:
                   type: string
                   description: >-
                     To create the page inside a category, provide the pre-existing category title
-                    here (case insensitive). The page is added after the category's existing pages.
+                    here (case insensitive). When two categories have the title, the page goes into
+                    the first in the index. Without `position`, the page is added after the
+                    category's existing pages. Not with a `parentId` other than null.
                   example: Installation
+                parentId:
+                  type:
+                    - integer
+                    - 'null'
+                  description: >-
+                    ID of a page in the same documentation section to place this page under. Null
+                    places it at the top level of the documentation. Only null can go with
+                    `categoryTitle`, which then decides.
+                  example: 86120
+                position:
+                  type: integer
+                  minimum: 0
+                  description: >-
+                    Where the page goes among its parent's items in the index, counted from 0. The
+                    items are the parent's pages, categories, links, labels and separators, in the
+                    order the editor's sidebar shows them, hidden and unpublished ones included. A position past the last item places it last.
+                  example: 0
+                hideFromIndex:
+                  type: boolean
+                  description: >-
+                    True to create the page [hidden from the
+                    index](/support-center/hidden-pages): once it is
+                    published, it is reachable by its address and through links, but readers do
+                    not see it in the index or in search. True needs the `page.publish`
+                    permission.
+                  example: false
                 message:
                   type: string
                   description: Page history message
@@ -345,6 +425,12 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/Page'
+        '400':
+          description: General Exception
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
         '403':
           description: Access denied
           content:
@@ -404,6 +490,115 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/UnsupportedContentType'
+        '429':
+          description: Too many requests
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TooManyRequests'
+      deprecated: false
+  /image-uploads:
+    post:
+      tags:
+        - Image
+      summary: Start an image upload
+      description: |-
+        Uploading an image takes three requests:
+
+        1. **Start an image upload** (this request) returns an `uploadUrl` and an `uploadId`. The link takes a file for 10 minutes.
+        2. **Send the file** to `uploadUrl`: an HTTP PUT with the file's raw bytes as the body and no other headers, not a form upload. For example: `curl -sS --upload-file screenshot.png "<uploadUrl>"`. This request goes straight to file storage, not to this API, so it takes no API key.
+        3. **[Add an image](/api#add-image)** with the `uploadId`. It checks the file and adds it to the project's Image Library.
+
+        Needs the `page.edit` permission. Rate limit: 3600 in 1 hour.
+      operationId: create_image_upload
+      parameters: []
+      responses:
+        '201':
+          description: Created
+          headers:
+            X-RateLimit-Limit:
+              $ref: '#/components/headers/X-RateLimit-Limit'
+            X-RateLimit-Remaining:
+              $ref: '#/components/headers/X-RateLimit-Remaining'
+            X-RateLimit-Reset:
+              $ref: '#/components/headers/X-RateLimit-Reset'
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ImageUpload'
+        '403':
+          description: Access denied
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AccessDenied'
+        '429':
+          description: Too many requests
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TooManyRequests'
+      deprecated: false
+  /images:
+    post:
+      tags:
+        - Image
+      summary: Add an image
+      description: |-
+        The last of the three requests that upload an image:
+
+        1. **[Start an image upload](/api#create-image-upload)** returns an `uploadUrl` and an `uploadId`.
+        2. **Send the file** to `uploadUrl`: an HTTP PUT with the file's raw bytes as the body, for example `curl -sS --upload-file screenshot.png "<uploadUrl>"`.
+        3. **Add an image** (this request) with the `uploadId`.
+
+        The file must be an image (such as PNG, JPEG, GIF, WebP or SVG) of at most 10 MB. It is added to the project's [Image Library](/support-center/image-library), and the `ref` it returns shows it in a page: `{% image url="asset:3xk9q2" %}`. Each `uploadId` is added once. Needs the `page.edit` permission. Rate limit: 3600 in 1 hour.
+      operationId: add_image
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - uploadId
+              properties:
+                uploadId:
+                  type: string
+                  description: The `uploadId` that Start an image upload returned
+                  example: Xb2kQ9vT0mLr7cWz4nYp1sHdFg8aJ3uE6iKoVbNq5RtCyMx2ZlAeUwPh9jGdSk0f
+                name:
+                  type: string
+                  description: Name of the image in the Image Library, any text
+                  example: Install step 1
+      responses:
+        '201':
+          description: Created
+          headers:
+            X-RateLimit-Limit:
+              $ref: '#/components/headers/X-RateLimit-Limit'
+            X-RateLimit-Remaining:
+              $ref: '#/components/headers/X-RateLimit-Remaining'
+            X-RateLimit-Reset:
+              $ref: '#/components/headers/X-RateLimit-Reset'
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Image'
+        '400':
+          description: >-
+            The file is not an image, is larger than 10 MB, is empty, or has not been sent to the
+            link yet, or the body is not JSON
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '403':
+          description: Access denied
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AccessDenied'
         '429':
           description: Too many requests
           content:
@@ -1445,7 +1640,7 @@ paths:
                   type: string
                   description: >-
                     Contents of the post in [Markdoc
-                    format](https://docs.developerhub.io/support-center/exporting-documentation#markdoc)
+                    format](/support-center/exporting-documentation#markdoc)
                   example: |
                     We just shipped **2.0**
 
@@ -1590,6 +1785,10 @@ components:
         - path
         - contentDraft
         - contentPublished
+        - parentId
+        - categoryTitle
+        - position
+        - hideFromIndex
       type: object
       properties:
         id:
@@ -1632,7 +1831,91 @@ components:
             - 'null'
           description: Published content in the selected format. Null if never published
           example: This is the page contents
+        parentId:
+          type:
+            - integer
+            - 'null'
+          description: >-
+            ID of the page this page is under in the index. Null at the top level or in a
+            category
+          example: 86120
+        categoryTitle:
+          type:
+            - string
+            - 'null'
+          description: >-
+            Title of the category the page is directly in. Null when its parent is a page or it
+            is at the top level
+          example: null
+        position:
+          type:
+            - integer
+            - 'null'
+          description: >-
+            Where the page is among its parent's items in the index, counted from 0, as create
+            and update take it. Null only for a page that is not in the index
+          example: 2
+        hideFromIndex:
+          type: boolean
+          description: >-
+            True if the page itself is hidden from the index. A page under a hidden page or
+            category is not shown either, but reads false here
+          example: false
       description: Page object
+    ImageUpload:
+      title: ImageUpload
+      required:
+        - uploadId
+        - uploadUrl
+        - expiresAt
+        - maxBytes
+      type: object
+      properties:
+        uploadId:
+          type: string
+          description: What Add an image takes once the file is sent to `uploadUrl`
+          example: Xb2kQ9vT0mLr7cWz4nYp1sHdFg8aJ3uE6iKoVbNq5RtCyMx2ZlAeUwPh9jGdSk0f
+        uploadUrl:
+          type: string
+          description: The link to PUT the file's raw bytes to
+          example: 'https://developerhub-uploaded-images.s3.eu-west-1.amazonaws.com/...'
+        expiresAt:
+          type: string
+          description: When the link stops taking a file
+          example: '2026-12-04T16:30:00+00:00'
+        maxBytes:
+          type: integer
+          description: The largest file the link takes, in bytes
+          example: 10485760
+      description: A link to send an image file to
+    Image:
+      title: Image
+      required:
+        - id
+        - ref
+        - url
+        - name
+      type: object
+      properties:
+        id:
+          type: string
+          description: Unique identifier in the Image Library
+          example: 3xk9q2
+        ref:
+          type: string
+          description: 'How a page shows the image, as the `url` of the image tag'
+          example: 'asset:3xk9q2'
+        url:
+          type: string
+          description: Address of the image
+          example: 'https://uploads.developerhub.io/prod/Ab3d/7kq2x9mz4c1v.png'
+        name:
+          type:
+            - string
+            - 'null'
+          description: Name of the image in the Image Library
+          example: Install step 1
+      description: An image in the Image Library
     User:
       title: User
       required:
@@ -2240,12 +2523,51 @@ components:
                 type: boolean
                 description: True if page is accessible for readers
                 example: true
+              slug:
+                type: string
+                description: Slug in the URL
+                example: getting-started
+              parentId:
+                type:
+                  - integer
+                  - 'null'
+                description: >-
+                  ID of the page this page is under in the index. Null at the top level or in a
+                  category
+                example: null
+              categoryTitle:
+                type:
+                  - string
+                  - 'null'
+                description: >-
+                  Title of the category the page is directly in. Null when its parent is a page or
+                  it is at the top level
+                example: null
+              position:
+                type:
+                  - integer
+                  - 'null'
+                description: >-
+                  Where the page is among its parent's items in the index, counted from 0. Null
+                  only for a page that is not in the index
+                example: 0
+              hideFromIndex:
+                type: boolean
+                description: >-
+                  True if the page itself is hidden from the index. A page under a hidden page or
+                  category is not shown either, but reads false here
+                example: false
           example:
             '6177':
               title: Getting Started
               updated: '2019-03-20T19:02:14+0000'
               documentationId: 412
               listed: true
+              slug: getting-started
+              parentId: null
+              categoryTitle: null
+              position: 0
+              hideFromIndex: false
         documentation:
           type: object
           description: A key-value dictionary mapping of documentation ID to documentation details
@@ -2535,6 +2857,8 @@ tags:
     description: 'Operations for listing, updating, cloning, and reporting on project versions.'
   - name: Reference
     description: 'Operations for adding, reading, and publishing API reference specifications.'
+  - name: Image
+    description: Operations for uploading images to show in pages.
   - name: Project
     description: 'Project-level operations such as export, search, audit log, and users.'
   - name: Changelog
