@@ -19,7 +19,7 @@ paths:
         Get a page by slugs and read its content in
         [Markdoc](/support-center/exporting-documentation#markdoc)
 
-        or a derived format. Rate limit: 60 in 1 minute.
+        or a derived format. Rate limit: 300 in 1 minute.
 
 
         Either `version_id` or `version_slug` must be provided. Either `documentation_id` or
@@ -613,7 +613,7 @@ paths:
       summary: Lists all project versions
       description: >-
         Lists all project versions that are accessible through the API Key. This will only list
-        non-deleted versions. Rate limit: 60 in 60 minutes.
+        non-deleted versions. Rate limit: 600 in 60 minutes.
       operationId: list_versions
       parameters: []
       responses:
@@ -797,7 +797,7 @@ paths:
       tags:
         - Documentation
       summary: Lists documentation sections in a version
-      description: 'Lists all documentation sections in a version. Rate limit: 60 in 60 minutes.'
+      description: 'Lists all documentation sections in a version. Rate limit: 600 in 60 minutes.'
       operationId: list_documentation
       parameters:
         - name: id
@@ -1292,8 +1292,8 @@ paths:
         - Project
       summary: Get all resources
       description: >-
-        Returns all pages, documentation, references and versions of your project. Rate limit: 30 in
-        60 minutes.
+        Returns all pages, documentation, references and versions of your project. Rate limit: 120
+        in 60 minutes.
       operationId: all_project
       parameters: []
       responses:
