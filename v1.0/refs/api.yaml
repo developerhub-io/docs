@@ -159,10 +159,11 @@ paths:
         Updates a page title, slug or draft contents, and moves the page or hides it from the index.
         Send only the fields to change. Moving or hiding a page alone does not change its draft or
         add to its history. A page moved under another page brings the pages under it along. Hiding
-        the page, or moving it under or out from under a hidden page or category, needs the
-        `page.publish` permission. Requests that move or hide pages in one documentation section
-        run one at a time: one that waits longer than 20 seconds for the others answers 429, and
-        can be sent again. Rate limit: 10800 in 1 hour.
+        or showing the page needs the `page.publish` permission. Moving it needs only `page.edit`,
+        also under or out from under a hidden page or category, which hides it from the index or
+        shows it there with them. Changes to one documentation section's index, from the API or the
+        editor, run one at a time: a request that waits longer than 20 seconds for the others
+        answers 429, and can be sent again. Rate limit: 10800 in 1 hour.
       operationId: update_page
       parameters:
         - name: id
@@ -185,7 +186,9 @@ paths:
                   example: Getting Started
                 slug:
                   type: string
-                  description: Slug in the URL. Generated if it was not provided
+                  description: >-
+                    Slug in the URL: letters, numbers and dashes only, up to 64 characters.
+                    Generated if it was not provided
                   example: getting-started
                 content:
                   type: string
@@ -284,7 +287,7 @@ paths:
       tags:
         - Page
       summary: Delete a page
-      description: 'Deletes a page and removes it from the navigation index. Rate limit: 10800 in 1 hour.'
+      description: 'Deletes a page and removes it from the navigation index. Needs the `page.publish` permission. Rate limit: 10800 in 1 hour.'
       operationId: delete_page
       parameters:
         - name: id
@@ -354,7 +357,9 @@ paths:
                   example: Getting Started
                 slug:
                   type: string
-                  description: Slug in the URL. Generated if it was not provided
+                  description: >-
+                    Slug in the URL: letters, numbers and dashes only, up to 64 characters.
+                    Generated if it was not provided
                   example: getting-started
                 content:
                   type: string
