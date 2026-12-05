@@ -176,7 +176,7 @@ Runs a relevance search over the published pages in a version.
 `get_page`
 {% /cell %}
 {% cell %}
-Reads a page's editable body as Markdoc.
+Reads a page's editable body as Markdoc, and where the page sits in the index.
 {% /cell %}
 {% /row %}
 {% row %}
@@ -184,7 +184,15 @@ Reads a page's editable body as Markdoc.
 `create_page`
 {% /cell %}
 {% cell %}
-Creates a page, optionally nested under an existing one. It starts unpublished.
+Creates a page, optionally under an existing page or in a category and at a given position. It starts unpublished, and can start [hidden from the index](../../writing-documentation/hidden-pages.md), which needs the publisher role.
+{% /cell %}
+{% /row %}
+{% row %}
+{% cell colwidth=[273] %}
+`move_page`
+{% /cell %}
+{% cell %}
+Moves a page within its documentation section, with the pages under it, or hides it from the index or shows it again. Hiding or showing needs the publisher role.
 {% /cell %}
 {% /row %}
 {% row %}
@@ -353,8 +361,8 @@ Reads the ratings and comments on a single page.
 
 Body edits are written to the page's **draft**, so nothing an agent writes is visible to readers until it is published, and publishing is a separate, explicit step. Two things work differently, and both are worth knowing before you point an agent at a live project:
 
-- **Titles and slugs are not drafted.** A rename takes effect straight away, published pages included. Changing a slug changes the page's URL, so have the agent run `list_backlinks` first to see what links to it.
-- **Deleting a page takes it off your site.** An agent has to pass the page's current slug back as confirmation, so it cannot delete a page it has not looked up. `restore_page` brings it back within 30 days, but at the bottom of its section rather than its old place. `list_backlinks` shows which pages would be left with a broken link.
+- **Titles, slugs and places in the index are not drafted.** A rename, a move or hiding a page takes effect straight away, published pages included. Changing a slug changes the page's URL, so have the agent run `list_backlinks` first to see what links to it.
+- **Deleting a page takes it off your site.** An agent has to pass the page's current slug back as confirmation, so it cannot delete a page it has not looked up. `restore_page` brings it back within 30 days, but at the bottom of its section rather than its old place; `move_page` can put it back. `list_backlinks` shows which pages would be left with a broken link.
 
 An agent can unpublish your only published version, and that takes your docs site offline until a version is published again. To stop an agent publishing, unpublishing or deleting at all, connect it with an [MCP key](#using-an-mcp-key) that has those tools switched off.
 
