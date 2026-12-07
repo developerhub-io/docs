@@ -36,9 +36,9 @@ The activity log is scoped as such:
 - Plan
 - Other
 
-Admins are able to see all logged activity. Users with other roles would only see logged activity that are concerned with content.
+Admins read the project's activity log in **Settings**, under **Audit**, then **Activity log**. They can search it and filter it by scope.
 
-On the dashboard, the last 100 logs will show.
+Everyone on the team can see the content changes in [Insights](collaboration/dashboard.md#tabs), under **Changes**, one row per person per day.
 
 ## Across a Whole Organisation
 

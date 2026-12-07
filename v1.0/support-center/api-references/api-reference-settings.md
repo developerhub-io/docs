@@ -9,7 +9,7 @@ keywords:
 tags: 
 ---
 
-Along with [code generation](code-generation.md), each API Reference has settings which you can manage. To open them, open [Manage Sections](../project-settings/managing-api-references.md#manage-sections) and select the API reference from the left list; its settings appear on the right as toggles. Most sit in the **Display** card; the playground and OAuth2 toggles sit in the **API Playground** card. Changes save as soon as you flip a toggle.
+Along with [code generation](code-generation.md), each API Reference has settings which you can manage. To open them, open the API reference's [settings](../project-settings/managing-api-references.md#api-reference-settings); they are toggles. Most sit in the **Display** card; the playground and OAuth2 toggles sit in the **API Playground** card. Changes save as soon as you flip a toggle.
 
 {% image url="../../../assets/api-reference-settings.png" /%}
 

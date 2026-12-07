@@ -115,7 +115,7 @@ The AI Agent is scoped to the API reference you are editing. It reads the curren
 
 To edit a definition that's already in your %product% project:
 
-- In the editor top navigation, open the section menu and choose the API reference from the API Reference group.
+- In the editor's page bar, open the section menu and choose the API reference from the API Reference group.
 - Once the API reference has loaded, click **Edit** in the bottom right. The API Editor opens in a new tab.
 - Make your changes. Click **Save Draft** in the top right when done.
 
@@ -125,8 +125,8 @@ Edits go into a draft. To publish, return to the API reference inside the editor
 
 To start from scratch:
 
-- In the editor top navigation, open the section menu.
-- Click **+ New API reference**.
+- In the editor's page bar, open the section menu.
+- Click **New API reference**.
 - Choose **Create from scratch**. The API Editor opens in a new tab with an empty OpenAPI 3.x document, ready to edit.
 
 To import an existing file instead, see [Importing References](uploading-references.md).

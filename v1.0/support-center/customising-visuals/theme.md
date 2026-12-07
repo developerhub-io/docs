@@ -30,6 +30,10 @@ New projects start on **Auto**.
 We suggest using the [light code theme](code-theme.md) when using the light theme.
 {% /callout %}
 
+## Opening Docs in a Theme
+
+A link to your docs can choose the theme they open in, whatever the default is. Add `?theme=light`, `?theme=dark` or `?theme=auto` to the address, for example `https://docs.acme.com/getting-started?theme=dark`. Readers can still change it with the theme toggle.
+
 ## Show Theme Toggle
 
 To show a theme toggle for readers:

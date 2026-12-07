@@ -11,9 +11,9 @@ tags:
 
 To upload a new reference or to override an existing reference, you may either do it using our [API](project-settings/api-key.md) or through the editor as such:
 
-- In the editor top navigation, open the section menu.
-- Click **+ New API reference**.
-- Choose **Upload OpenAPI definition**.
+- In the editor's page bar, open the section menu.
+- Click **New API reference**.
+- Choose **Upload OpenAPI**.
 - Choose a valid OpenAPI 2/3 (Swagger) JSON or YAML file.
 - Wait until validation and parsing is complete.
 

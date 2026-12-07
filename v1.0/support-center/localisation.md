@@ -80,9 +80,8 @@ Translations are kept in %product%. They are not written to a [synced GitHub rep
 
 To keep a documentation section or API reference in your source language only:
 
-1. Open Manage Sections (section menu → settings {% icon classes="fas fa-cog" /%} cog).
-2. Select the documentation section or API reference.
-3. Under **Translation**, switch off **Translate this section** (or **Translate this API reference**).
+1. Open the [section settings](project-settings/managing-documentation.md#section-settings) of the documentation section or API reference.
+2. Under **Translation**, switch off **Translate this section** (or **Translate this API reference**).
 
 Its pages then show in your source language whichever language a reader picks.
 

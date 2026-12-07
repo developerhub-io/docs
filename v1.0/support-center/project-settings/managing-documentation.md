@@ -11,44 +11,41 @@ tags:
 
 Documentations are containers of documentation pages. Each big topic of your project should be contained in a documentation.
 
-## Manage Sections
+## Section Settings
 
-Documentation sections and API references live on the same **Manage Sections** page. To open it:
+The documentation section you are writing in is named in the editor's page bar, after the version. Click it to switch sections. **Manage sections** {% icon classes="fas fa-cog" /%} in the same menu holds the open section's actions: publish its drafts, publish or unpublish it, copy it to another version, or open its **Section settings**.
 
-- In the editor top navigation, click on the section menu.
-- Click the settings {% icon classes="fas fa-cog" /%} cog.
+{% image url="../../../assets/page-bar-section-menu.png" /%}
 
-The left list groups sections under **Documentation** and **API Reference** headers. Select a documentation section to see and edit its settings on the right.
+Every section is also listed in **Settings**, under **Versions \& Sections**, beneath the version it belongs to. Click **Settings** on a section's row to open its settings.
 
 ## Creating Documentation
 
 To create a documentation:
 
-1. Open the section menu in the top navigation.
-2. Under the Documentation group, click **+ New documentation**.
+1. In the page bar, open the section menu.
+2. Click **New documentation**.
 3. Give it a title.
 
 ## Publishing Documentation
 
 Documentation by default are not published. To publish (or unpublish):
 
-- Open Manage Sections.
-- Select the documentation.
-- Use the **Publish** / **Unpublish** button in the header.
+- In the page bar, open the section menu and choose **Manage sections**, then **Publish section** or **Unpublish section**.
+- Or use **Publish** / **Unpublish** at the top of the section's settings.
 
-When a documentation is unpublished, an `Unpublished` pill shows on the section menu and in the Manage Sections list.
+When a documentation is unpublished, an `Unpublished` pill shows in the section menu and in Versions \& Sections.
 
 ## Exporting a Documentation as PDF
 
-Manage Sections has an **Export** card with an **Export as PDF** button. It opens the [PDF Export](../pdf-export.md) pane with only that documentation section selected, so you can hand someone a PDF of one section rather than the whole version.
+The section's settings have an **Export** card with an **Export as PDF** button. It opens the [PDF Export](../pdf-export.md) pane with only that documentation section selected, so you can hand someone a PDF of one section rather than the whole version.
 
 ## Deleting Documentation
 
 To delete a documentation:
 
-- Open Manage Sections.
-- Select the documentation.
-- In the Danger zone card, click **Delete section**.
+- Open the section's settings.
+- In the Danger zone card, click **Delete documentation**.
 - Confirm your deletion.
 
 {% callout type="warning" title="Warning" %}
@@ -59,10 +56,8 @@ Once a documentation is deleted, it cannot be retrieved back.
 
 To change a documentation order in the picker:
 
-- Open Manage Sections.
-- Drag the documentation in the left list from the handle {% icon classes="fas fa-grip-vertical" /%}.
+- Open **Settings**, then **Versions \& Sections**.
+- Drag the documentation from the handle {% icon classes="fas fa-grip-vertical" /%}.
 - Drop the documentation in the desired place.
-
-You can only reorder within the Documentation group; drag-and-drop between Documentation and API Reference is not supported.
 
 If the documentation is ordered first and is published, then it will be the default documentation to load for your readers.

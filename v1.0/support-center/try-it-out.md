@@ -35,7 +35,7 @@ Access-Control-Max-Age: 86400
 
 ## Enabling the API Playground
 
-To enable the API Playground for an API Reference, open [Manage Sections](project-settings/managing-api-references.md#manage-sections), select the API reference, and turn on **Show API Playground** in the API Playground card.
+To enable the API Playground for an API Reference, open the API reference's [settings](project-settings/managing-api-references.md#api-reference-settings) and turn on **Show API Playground** in the API Playground card.
 
 ## API Playground Support
 

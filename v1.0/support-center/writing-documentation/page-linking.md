@@ -86,15 +86,18 @@ Links with issues are also underlined in the editor:
 - Orange underline indicates a warning or lower-severity issue.
 - Red underline indicates a higher-severity issue (for example, a broken or unreachable link).
 
-### Analyse Links for Entire Version
+### Broken Links in a Version
 
-You can analyse all links in a version at once by:
+Each version has a **Broken links** page listing every broken link and link warning in the pages your readers can reach. It is checked again after each publish, so it is ready the moment you open it. Open a page from the list to fix its link.
 
-- Open Manage Versions (version menu → settings {% icon classes="fas fa-cog" /%} cog).
-- Select the version.
-- In the Lifecycle card, next to **Check broken links**, click **Check links**. The **Analyse links** dialog lists every broken link and link warning, grouped by section.
+{% image url="../../../assets/broken-links-page.png" /%}
 
-{% image url="../../../assets/analyse-links-dialog.png" /%}
+To open it, do any of the following:
+
+- In [Insights](../collaboration/dashboard.md), click **Review links** next to the broken links on Overview.
+- Open the version's [settings](../project-settings/managing-versions.md#version-settings) and, in the Reports card, click **Check links**.
+
+**Check again** checks every page in the version, drafts included. **Fix these with AI** hands the list to [AI Agent](../ai-agent.md).
 
 ### View Broken Links in a Page
 

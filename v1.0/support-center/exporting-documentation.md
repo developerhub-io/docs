@@ -45,9 +45,8 @@ To learn how to import this export back into %product%, check [Importing Documen
 
 You can also export a single version on its own:
 
-- Open **Manage Versions** (version menu → settings {% icon classes="fas fa-cog" /%} cog).
-- Select the version.
-- Under **Lifecycle**, choose **Export as Markdoc** for a full-fidelity zip you can re-import with no data loss, or **Export as Markdown** for a portable zip for external use.
+- Open the version's [settings](project-settings/managing-versions.md#version-settings).
+- In the Export card, choose **Export as Markdoc** for a full-fidelity zip you can re-import with no data loss, or **Export as Markdown** for a portable zip for external use.
 
 The download is a zip named after the version, containing that version's documentations, pages, and API references. Project-wide changelogs are not included in a single-version export; use a [project export](exporting-documentation.md#exporting-a-project) if you need them.
 

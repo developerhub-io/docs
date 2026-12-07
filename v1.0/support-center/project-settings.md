@@ -15,8 +15,7 @@ Project Settings is a full page where you change [hosting](hosting.md), [customi
 
 To open Project Settings:
 
-- In the editor top navigation, click on the project menu.
-- Click the settings {% icon classes="fas fa-cog" /%} cog.
+- Click **Settings** {% icon classes="fas fa-cog" /%} in the editor's top bar.
 
 You can also press {% key key="⌘" /%}/{% key key="Ctrl" /%} + {% key key="K" /%} and type the name of the setting you're looking for.
 
@@ -25,15 +24,16 @@ You can also press {% key key="⌘" /%}/{% key key="Ctrl" /%} + {% key key="K" /
 Project Settings is organised into groups. Each group contains panes:
 
 - **General**: Project title, project ID, privacy policy URL, move content, delete project.
-- **Insights**: Dashboard view (activity, drafts, comments, feedback).
 - **Hosting & Domain**: Subdomain, custom domain, base path, search-engine indexing, redirects, server headers.
 - **Customisation**: Logo, favicon, top navigation links, colours, font, theme, [Custom CSS](customising-visuals/custom-css.md), [Custom Footer](customising-visuals/custom-footer.md), [HEAD tags](custom-javascript.md).
 - **Access**: [Password](private-docs.md#password-protect-set-up), [email](private-docs/email-invite.md), [SSO](private-docs/reader-single-sign-on.md) and [JWT](private-docs/custom-login.md) access.
 - **Feedback**: [Reader feedback and AI moderation](feedback.md#feedback-settings).
-- **Content**: [Glossary](glossary.md), [Navigation Groups](customising-visuals/top-navigation-bar.md#navigation-structure), [Project Variables](variables.md), [Page Tags](tags.md), [Audiences](conditional-content.md).
+- **Structure**: [Versions \& Sections](project-settings/managing-versions.md#version-settings), [Navigation Groups](customising-visuals/top-navigation-bar.md#navigation-structure), [Changelogs](changelogs.md).
+- **Content**: [Glossary](glossary.md), [Project Variables](variables.md), [Page Tags](tags.md), [Audiences](conditional-content.md), [Translation](localisation.md).
 - **Developers**: [API Keys](project-settings/api-key.md), [Integrations](integrations.md) (Slack, GitHub, Intercom, Google Analytics), [Docs Sync](github-sync.md).
 - **AI**: [AI Agents \& MCP](ai-features.md), [Self-Updating Docs](self-updating-docs.md).
 - **Team**: [Invite teammates, change roles, transfer ownership](collaboration.md).
+- **Activity log**: [Everything audited in the project](activity-log.md), for admins.
 - **Plan \& Usage**: Current plan, seats, [upgrade](supercharged-plans.md).
 - **Advanced**: Editorial flow toggles, pinned deployment, multi-format exports.
 

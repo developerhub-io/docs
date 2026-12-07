@@ -143,16 +143,17 @@ Our pages are print-optimised (specially for A4 paper size). We recommend always
 
 %product% sites can be embedded using `iframe` as needed. This is specially helpful if you wish to create a documentation widget so your reader can follow the instructions without leaving their tabs.
 
-There are two types of embed mode:
+There are three types of embed mode:
 
 - Minimal: Hides the top navigation, footer, index and table of contents. Mode is `embed`.
 - Normal: Hides the top navigation and footer only. Mode is `embed_full`.
+- Frame: Keeps the whole site, navigation and search included, and hides only floating widgets and the cookie notice. Mode is `frame`.
 
 {% callout title="Note" %}
 Minimal and normal modes are the same when window width is small as index and table of contents are hidden when window width is small by default.
 {% /callout %}
 
-Embed mode is enabled by adding a `?mode=embed` or `?mode=embed_full` to any %product% URL (except landing pages). For example, if you want to show your users a page under `https://dev.company.io/ios/getting-started` then you may load an `iframe` with `src="https://dev.company.io/ios/getting-started?mode=embed"`
+Embed mode is enabled by adding `?mode=embed`, `?mode=embed_full` or `?mode=frame` to any %product% URL (except landing pages). For example, if you want to show your users a page under `https://dev.company.io/ios/getting-started` then you may load an `iframe` with `src="https://dev.company.io/ios/getting-started?mode=embed"`
 
 ```markup {% title="HTML" %}
 <iframe style="position:fixed;width: 500px;height: 450px;background: white;right: 100px;bottom: 0px;z-index: 10;border: 1px solid #bbb;border-radius: 5px;" src="https://docs.developerhub.io/support-center/uploading-references?mode=embed"></iframe>
@@ -161,3 +162,11 @@ Embed mode is enabled by adding a `?mode=embed` or `?mode=embed_full` to any %pr
 Here is a preview:
 
 {% image url="../../assets/reader-embed-mode.png" /%}
+
+### Framing Your Whole Site
+
+To show your live docs inside another page as they are, for example as a showcase on your homepage, use `?mode=frame`. Readers get the full site with its navigation, search and Ask AI, while floating widgets and the cookie notice stay out of the way of the page around it. Add `&theme=light` or `&theme=dark` to match that page's [theme](customising-visuals/theme.md#opening-docs-in-a-theme).
+
+```markup {% title="HTML" %}
+<iframe style="width: 100%; height: 640px; border: 0;" src="https://docs.acme.com/getting-started?mode=frame&theme=light"></iframe>
+```

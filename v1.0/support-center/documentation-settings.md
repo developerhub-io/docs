@@ -19,9 +19,8 @@ Minimal layout is no longer supported. Only wide layout is available. Also, inde
 
 You may manually set a description for your Documentation. The description will be read by search engines and shown in search results. To set the description:
 
-- Open Manage Sections (section menu → settings {% icon classes="fas fa-cog" /%} cog).
-- Select the documentation.
-- Edit the documentation description.
+- Open the documentation's [section settings](project-settings/managing-documentation.md#section-settings).
+- In the Identity card, edit **Description**.
 
 ## Collapsible Index
 
@@ -29,9 +28,8 @@ By default, the index of your documentation is all expanded. That means that the
 
 If your documentation has a long index, you might want to consider setting the index to collapsible. To achieve that:
 
-- Open Manage Sections (section menu → settings {% icon classes="fas fa-cog" /%} cog).
-- Select the documentation.
-- Check "Can parent pages indices collapse?" option.
+- Open the documentation's [section settings](project-settings/managing-documentation.md#section-settings).
+- In the Display card, turn on **Collapse parent page indices**.
 
 {% callout title="Only in live mode" %}
 The index will always be expanded in edit mode. This setting only has an effect in live mode.
@@ -43,9 +41,8 @@ By default, all categories of your documentation would be expanded.
 
 To change this behaviour and allow categories to be collapsed:
 
-- Open Manage Sections (section menu → settings {% icon classes="fas fa-cog" /%} cog).
-- Select the documentation.
-- Check "Can categories collapse?"
+- Open the documentation's [section settings](project-settings/managing-documentation.md#section-settings).
+- In the Display card, turn on **Collapse categories**.
 
 {% callout title="Manually Toggle Categories?" %}
 If you want the categories to be manually toggle-able, add a [HEAD tag](custom-javascript.md) containing a script with `window.settings.categoryToggle = true`.
@@ -55,8 +52,7 @@ If you want the categories to be manually toggle-able, add a [HEAD tag](custom-j
 
 To enable your readers to see who updated the page last, and when was it updated, you can enable Show Page Last Updated setting. To achieve that:
 
-- Open Manage Sections (section menu → settings {% icon classes="fas fa-cog" /%} cog).
-- Select the documentation.
+- Open the documentation's [section settings](project-settings/managing-documentation.md#section-settings).
 - In the Display card, set **Show last-updated** to one of **Disabled**, **Date \& author** or **Date only**.
 
 {% image url="../../assets/reader-last-updated.png" %}
@@ -67,6 +63,5 @@ Date only, shown at the foot of the page
 
 If needed, you can copy a documentation section to a version. The same documentation slug should not exist in the destination version. To copy the documentation section to a version:
 
-- Open Manage Sections (section menu → settings {% icon classes="fas fa-cog" /%} cog).
-- Select the documentation.
-- Click on Copy to Version and select the version.
+- In the page bar, open the section menu and choose **Manage sections**, then **Copy to another version**.
+- Pick the version.

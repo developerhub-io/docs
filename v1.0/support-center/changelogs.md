@@ -21,21 +21,21 @@ Changelogs operate independently of specific versions, in contrast to pages. Whe
 
 To create a changelog:
 
-- In the editor top navigation, open the scope picker and choose **Changelogs**.
-- Click **Create new changelog**.
-- Give it a title and click Create.
+- In the editor's page bar, open the first menu and choose **Changelogs**.
+- Open the changelog menu next to it and click **New changelog**.
+- Give it a title and click **Create**.
 
-You can now change the path and description of the changelog from its settings {% icon classes="fas fa-cog" /%}.
+To change the changelog's path and description, choose **Manage changelogs** {% icon classes="fas fa-cog" /%} in the same menu. It opens **Settings**, then **Changelogs**, where every changelog in the project is listed.
 
 ## Placing a Changelog in the Navigation
 
 A changelog can sit inside a [navigation group](customising-visuals/top-navigation-bar.md#navigation-structure), alongside the documentation sections and API references it belongs with, rather than on its own in the top navigation bar.
 
-Open Manage Changelogs, select the changelog, and pick a group next to **Navigation group**. Choose **None** to take it out again. A changelog can be in one group at a time.
+Open **Settings**, then **Changelogs**, select the changelog, and pick a group next to **Navigation group**. Choose **None** to take it out again. A changelog can be in one group at a time.
 
 ## Adding a Post
 
-To add a new post to the changelog, click on New Post. Each post has a label, a slug to be accessed from, and contents. The contents of a post are the same as documentation pages and can include any block.
+To add a new post to the changelog, click **New post** in the page bar. Each post has a label, a slug to be accessed from, and contents. The contents of a post are the same as documentation pages and can include any block.
 
 ## Creating Posts Programmatically
 
@@ -51,10 +51,10 @@ Changelogs can be subscribed to through an RSS feed. This enables users to remai
 
 ## Importing Posts
 
-Posts can be imported in [markdoc format](github-sync/markdoc-format.md#changelog) by clicking the import button {% icon classes="fas fa-download" /%} next to the changelog title.
+Posts can be imported in [markdoc format](github-sync/markdoc-format.md#changelog): open the **…** menu in the changelog's page bar and choose **Import posts (.md)**.
 
 Importing posts only adds posts to the changelog. It does not remove any posts.
 
 ## Exporting Changelog
 
-All posts in a changelog can be exported by clicking the export button {% icon classes="fas fa-upload" /%} next to the changelog title. Posts are exported in [markdoc format](github-sync/markdoc-format.md).
+All posts in a changelog can be exported from the **…** menu in its page bar, with **Export all posts**. Posts are exported in [markdoc format](github-sync/markdoc-format.md).

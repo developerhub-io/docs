@@ -19,8 +19,8 @@ The merged result is saved as a **draft** API reference so you can review it bef
 
 To create a merged API reference:
 
-- In the editor top navigation, open the section menu.
-- Click **+ New API reference**.
+- In the editor's page bar, open the section menu.
+- Click **New API reference**.
 - Choose **Merge references**.
 - (Optional) Add an **Override API Reference**.
 - Select the API references you want to merge from the list (from the current version).

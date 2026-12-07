@@ -1,37 +1,42 @@
 ---
 type: page
-title: Dashboard
+title: Insights
 listed: true
 description: 
-index_title: Dashboard
+index_title: Insights
 hidden: false
-keywords: 
+keywords: dashboard, insights, overview, analytics
 tags: 
 ---
 
-Dashboard is where every teammate should start their day.
+Insights is where every teammate should start their day. It shows what needs attention in your docs and how readers are using them.
 
-{% image url="../../../assets/editor-dashboard.png" /%}
+To open it, click **Insights** {% icon classes="fas fa-chart-simple" /%} in the editor's top bar.
 
-## What is in the Dashboard?
+{% image url="../../../assets/editor-insights-overview.png" /%}
 
-The dashboard helps your teammates find upcoming items as fast as possible. Its **Overview** tab shows:
+## Overview
 
-- A count of the versions, documentation sections, API references and pages in the project.
-- **Comments**: the unresolved comments that are assigned to you, and other recent threads.
-- **Draft pages**: pages that have not been published yet.
-- **AI agent runs**: what the [AI Agent](../self-updating-docs.md) proposed on your pull requests, when Self-Updating Docs is set up.
-- **Activity**: the past 7 days of the [activity log](../activity-log.md), so you keep up with your teammates.
+Insights opens on **Overview**, which lists what needs attention in the project, most urgent first:
 
-Two more tabs sit next to Overview:
+- **Links**: broken links in your published pages. **Review links** opens the version's [broken links](../writing-documentation/page-linking.md#broken-links-in-a-version).
+- **Searches**: what readers [searched for](../search-analytics.md) and found nothing.
+- **Feedback**: written [feedback](../feedback.md) from readers that nobody has resolved yet.
+- **Ratings**: pages with more dislikes than likes.
+- **Drafts**: pages with unpublished changes saved in the last 14 days. **Review drafts** opens the version's [Drafts](../writing-documentation/draft-mode.md#all-drafts-in-a-version) page.
+- **Comments**: open [comment](../comments.md) threads, including those that mention you.
 
-- **Search analytics**: understand how readers are using your search bar, and whether they are finding what they're looking for. See [search analytics](../search-analytics.md).
-- **Feedback**: read and analyse [feedback](../feedback.md) trends on your pages.
+Each item leaves the list once it is fixed or resolved. Several have a button that hands the job to [AI Agent](../ai-agent.md), such as **Fix these with AI** for broken links.
 
-## How to get to the Dashboard?
+Beside the list are the page you had open last, a summary of your readers' searches and feedback, your team's changes over the past 7 days, and what the [AI Agent](../self-updating-docs.md) proposed on your pull requests when Self-Updating Docs is set up.
 
-To open the dashboard:
+## Tabs
 
-- In the editor top navigation, open the scope picker and choose **Dashboard**.
+Four more tabs sit next to Overview:
 
-You can also open Project Settings → **Insights** and click **Open dashboard**.
+- **Page views**: find out who reads your docs, from people and AI to search engines and other bots. See [page views](../page-views.md).
+- **Search**: understand how readers are using your search bar, and whether they are finding what they're looking for. See [search analytics](../search-analytics.md).
+- **Feedback**: read and resolve the [feedback](../feedback.md) readers left on your pages.
+- **Changes**: what your team changed in the docs, one row per person per day. Filter by person or version, and click a page to open it.
+
+Changes covers content only. Admins find changes to settings, people and API keys in the [activity log](../activity-log.md).

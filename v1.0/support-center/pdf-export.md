@@ -39,8 +39,8 @@ The build appears in the **Generated PDFs** card below and moves through Queued 
 
 Two shortcuts open the pane with the selection already made for you:
 
-- Manage Versions (version menu → settings {% icon classes="fas fa-cog" /%} cog) → select the version → **Export as PDF**, which preselects that version.
-- Manage Sections (section menu → settings {% icon classes="fas fa-cog" /%} cog) → select the documentation section or API reference → **Export as PDF**, which preselects that one section on its own.
+- **Export as PDF** in a [version's settings](project-settings/managing-versions.md#version-settings), which preselects that version.
+- **Export as PDF** in a documentation section's or API reference's [settings](project-settings/managing-documentation.md#section-settings), which preselects that one section on its own.
 
 ## Choosing What the PDF Covers
 

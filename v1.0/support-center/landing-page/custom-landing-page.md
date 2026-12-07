@@ -26,7 +26,6 @@ A custom landing page built from HTML
 
 To switch a landing page to custom HTML:
 
-- In the editor top navigation, open the scope picker and select **Landing Pages**.
 - Open [Manage Landing Pages](../landing-page.md#managing-landing-pages) and select the page (the main landing page or a custom page).
 - Under **Customise**, turn on **Use custom HTML page**.
 

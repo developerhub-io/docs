@@ -47,6 +47,21 @@ Draft page
 
 Draft pages show a draft page icon in the index. The page bar reads **Draft ahead of live**, with **Show Published** to compare against what readers see, and the **Publish** {% icon classes="fas fa-forward" /%} button publishes your changes.
 
+## All Drafts in a Version
+
+Each version has a **Drafts** page listing every page with changes readers can't see yet. To open it, open the section menu in the editor's page bar and choose **View drafts**. It shows that section's drafts; choose **All sections** to see the whole version.
+
+{% image url="../../../assets/drafts-page.png" /%}
+
+Each row says who made the last change and how, such as "Imported by you on 1 Dec". **Compare** opens the page marked against what readers see, or **Preview** for a page that has never been published.
+
+Tick the pages you want, then:
+
+- **Publish** to publish them all at once.
+- **Discard drafts** to take them back to what readers see. Each draft is kept in [Edit history](../page-history.md) as **Discarded draft**. A page that has never been published keeps its draft, since there is nothing to go back to.
+
+**Publish drafts**, under **Manage sections** in the same menu, opens this page with every draft in the section ticked.
+
 ## Draft Pages History
 
 Every draft is saved in the page history and is indicated as a draft version.

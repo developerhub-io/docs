@@ -11,7 +11,7 @@ tags: customisation
 
 If you wish to change %product% UI text that shows to your readers, which defaults to English, then you can modify it through two ways:
 
-- Changing the Language in the documentation section's settings on the Manage Sections page.
+- Changing the Locale in the documentation section's settings.
 - Modifying the [javascript](../custom-javascript.md).
 
 ## Which Text Can be Changed?
@@ -90,9 +90,8 @@ The text that is available to be translated is detailed as such:
 
 To specify in which language should the UI text show in:
 
-- Open Manage Sections (section menu → settings {% icon classes="fas fa-cog" /%} cog).
-- Select the documentation.
-- Next to Language, select the language to translate the UI text to.
+- Open the documentation's [section settings](../project-settings/managing-documentation.md#section-settings).
+- In the Display card, next to **Locale**, select the language to translate the UI text to.
 
 Each documentation can have its own translation. On a project using [Translation](../localisation.md), the interface follows the language each reader picks instead, and this setting is not used.
 

@@ -11,7 +11,7 @@ tags:
 
 Gather feedback from your readers right away from the pages.
 
-To ensure that your documentation is of high quality, up-to-date, and brings the needed information to your readers, then gathering feedback from your readers is of high importance. %product% brings feedback to your readers on the pages, and crunches the data out for you in the dashboard, so you can iterate on the docs and have happier readers.
+To ensure that your documentation is of high quality, up-to-date, and brings the needed information to your readers, then gathering feedback from your readers is of high importance. %product% brings feedback to your readers on the pages, and crunches the data out for you in [Insights](collaboration/dashboard.md), so you can iterate on the docs and have happier readers.
 
 ## How does Feedback work for readers?
 
@@ -23,27 +23,25 @@ Feedback prompt, after the reader answers
 
 ## Where can I find the received Feedback?
 
-Feedback can be observed on two levels: Page and project. When a page is liked or disliked, you can view the average sentiment of the page on the right sidebar. You can also see the sentiment log over time, as well as the messages that you received for that page. You may mark the message as read.
+Feedback can be observed on two levels: Page and project. When a page is liked or disliked, you can view the average sentiment of the page on the right sidebar. You can also see the sentiment log over time, as well as the messages that you received for that page. Once you have dealt with a message, click **Resolve**.
 
 {% image url="../../assets/page-feedback-sidebar.png" %}
 A page's own feedback: its rating, sentiment over time, and the messages readers left
 {% /image %}
 
-Also, in the [dashboard](collaboration/dashboard.md), you are also able to see the sentiment for the project against time, as well as all the unread messages. Furthermore, you will find in the dashboard a list of the most liked pages as well as the least liked pages. You can use this information to apply the good documentation style applied in most likes pages into the least liked pages, and analyse the messages to learn how to make the pages better.
+Also, the **Feedback** tab of [Insights](collaboration/dashboard.md) shows the sentiment for the project over time, the written feedback page by page, and the most liked and most disliked pages. You can use this information to apply the good documentation style applied in most liked pages into the most disliked pages, and analyse the messages to learn how to make the pages better.
 
-{% image url="../../assets/feedback-dashboard.png" %}
-The feedback dashboard: sentiment over time, the inbox, and the most and least liked pages
+{% image url="../../assets/feedback-insights.png" %}
+Written feedback on the Feedback tab, ready to resolve
 {% /image %}
 
-You can also download feedback as a CSV from the dashboard, using the download option next to **Feedback Inbox**.
+Click **Resolve** on a message once you have dealt with it, or **Resolve all** on a page. **Not resolved** shows what is left to deal with, and **Resolved** shows who resolved each message and when, with **Reopen** to bring one back.
+
+You can also download feedback as a CSV from the Feedback tab, using the download option next to **Written feedback**.
 
 Beside it, **Analyse with AI** hands the feedback to [AI Agent](ai-agent.md). The agent opens with a request to read what readers liked and disliked, find the common themes, and name the pages to improve, ready for you to send. It needs a plan with AI features, the agent switched on for the project, and writer access or above.
 
-{% image url="../../assets/feedback-inbox-analyse-with-ai.png" %}
-Downloading the feedback as CSV, and handing it to AI Agent
-{% /image %}
-
-Feedback can be marked as spam by anyone on the team. Feedback marked as spam would be minimised in the feedback dashboard. Spam feedback would not show up under the feedback sidebar of a page. Spam feedback does not count into any statistics nor would they be sent through our notification channels. You could also use [an automatic spam filter](feedback.md#feedback-spam-filter).
+Feedback can be marked as spam by anyone on the team, from the message's menu in the page's feedback panel. Spam feedback would not show up under the feedback sidebar of a page. Spam feedback does not count into any statistics nor would they be sent through our notification channels. You could also use [an automatic spam filter](feedback.md#feedback-spam-filter).
 
 ## Feedback Notifications
 

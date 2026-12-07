@@ -38,11 +38,10 @@ You can reorder the navigation groups as needed here, by dragging them. The orde
 
 Now to assign a documentation section or an API reference to the navigation group:
 
-1. Open Manage Sections (section menu → settings {% icon classes="fas fa-cog" /%} cog).
-2. Select the documentation or API reference.
-3. Next to Navigation Group, assign a navigation group.
+1. Open the [section settings](../project-settings/managing-documentation.md#section-settings) of the documentation or API reference.
+2. In the Display card, next to **Navigation group**, assign a navigation group.
 
-To assign a [changelog](../changelogs.md) instead, open Manage Changelogs, select the changelog, and pick a group next to **Navigation group**. Choose **None** to take it back out. A changelog can belong to one group at a time.
+To assign a [changelog](../changelogs.md) instead, open **Settings**, then **Changelogs**, select the changelog, and pick a group next to **Navigation group**. Choose **None** to take it back out. A changelog can belong to one group at a time.
 
 ### Navigation Group Icons
 

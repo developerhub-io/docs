@@ -28,9 +28,9 @@ The designer shows a live preview of your page as readers will see it, with a se
 
 To open the designer, do any of the following:
 
-- In the editor top navigation, open the scope picker and choose **Landing Pages**. This opens the main landing page in the designer.
+- In the editor's page bar, open the first menu and choose **Landing pages**. This opens the main landing page in the designer.
+- Open the landing page menu next to it to switch between the main landing page and your custom pages.
 - From [Manage Landing Pages](landing-page.md#managing-landing-pages), select a page and click **Edit design**.
-- Use the Landing Pages picker in the editor top navigation to switch between the main landing page and your custom pages.
 
 {% image url="../../assets/73d1e6060d8b29f8dcb326d106f1610c3b1250a7.png" %}
 The landing page designer
@@ -148,14 +148,14 @@ Custom pages are additional landing pages that live at a path of your choosing. 
 
 To create one:
 
-1. In the editor top navigation, open the scope picker and choose **Landing Pages**.
-2. Open [Manage Landing Pages](landing-page.md#managing-landing-pages), or use the Landing Pages picker, and click **New custom page**.
+1. In the editor's page bar, open the first menu and choose **Landing pages**.
+2. Open the landing page menu next to it and click **New landing page**, or click **New custom page** on [Manage Landing Pages](landing-page.md#managing-landing-pages).
 3. Enter the path the page should live on, such as `pricing` (omit your project's basepath if you have one).
 4. The page opens in the designer, ready to build.
 
 ## Managing Landing Pages
 
-The **Manage Landing Pages** screen lists the main landing page and all your custom pages, and is where you change everything other than the design itself.
+The **Manage Landing Pages** screen lists the main landing page and all your custom pages, and is where you change everything other than the design itself. To open it, choose **Manage landing pages** {% icon classes="fas fa-cog" /%} in the landing page menu of the page bar.
 
 {% image url="../../assets/9687dd4023a7c594d2972b13373908cf00aa2de3.png" %}
 Manage Landing Pages

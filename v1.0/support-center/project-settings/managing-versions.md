@@ -13,23 +13,24 @@ Using %product%, you can version your documentations. The default version is cal
 
 Versioning is very powerful. When pages are [linked](../writing-documentation/page-linking.md) inside a version, and that version is cloned, all the page links are updated accordingly to the match the new version.
 
-## Manage Versions
+## Version Settings
 
-Most version actions live on the **Manage Versions** page. To open it:
+The version you are writing in is named in the editor's page bar. Click it to switch versions. **Manage versions** {% icon classes="fas fa-cog" /%} in the same menu holds the open version's actions: publish or unpublish it, lock it, duplicate it, or open its **Version settings**.
 
-- In the editor top navigation, click on the version menu.
-- Click the settings {% icon classes="fas fa-cog" /%} cog.
+{% image url="../../../assets/page-bar-version-menu.png" /%}
 
-The left list shows every version in the project. Select a version to see and edit its settings on the right.
+Every version is also listed in **Settings**, under **Versions \& Sections**, with its documentation sections and API references under it. Click **Settings** on a version's row to open its settings, or **…** for its actions.
+
+{% image url="../../../assets/settings-versions-sections.png" /%}
 
 ## Creating Versions
 
 To create a new version:
 
-1. Open the version menu in the top navigation.
-2. Click **+ New version**.
+1. In the page bar, open the version menu.
+2. Click **New version**.
 3. Give it a name.
-4. Choose **Clone from current version** to copy every documentation and page from the current version, or **Create from scratch** to start empty.
+4. Choose **Clone from** the version you have open to copy its documentation sections, API references and pages, or **Create from scratch** to start empty.
 
 {% callout type="success" title="What has happened?" %}
 When you clone a version, every documentation, API reference and page under the source version is copied to the new version.
@@ -59,7 +60,7 @@ If a page with the same slug is already in that section, choose what happens to 
 
 To move the pages rather than copy them, choose **Move** instead of **Copy**.
 
-If the copies link to pages the other version does not have, you are told how many, so you can [check that version's broken links](../writing-documentation/page-linking.md#analyse-links-for-entire-version).
+If the copies link to pages the other version does not have, you are told how many, so you can [check that version's broken links](../writing-documentation/page-linking.md#broken-links-in-a-version).
 
 To copy a whole documentation section, see [Copy Documentation to Version](../documentation-settings.md#copy-documentation-to-version).
 
@@ -67,12 +68,12 @@ To copy a whole documentation section, see [Copy Documentation to Version](../do
 
 Versions by default are not published. To publish (or unpublish):
 
-- Open the version menu in the top navigation, then select the version.
-- In Manage Versions, toggle **Published** in the Visibility card or use the **Publish** / **Unpublish** button in the header.
+- In the page bar, open the version menu and choose **Manage versions**, then **Publish version** or **Unpublish version**.
+- Or use **Publish** / **Unpublish** at the top of the version's settings.
 
 When a version gets published, only published documentation and API references in the version would be viewable by readers. Unpublishing a version makes the version and all its contents unviewable by readers, but it does not modify the publish state for its documentation and API references.
 
-Unpublished versions show an `Unpublished` pill on the version menu and in the Manage Versions list.
+Unpublished versions show an `Unpublished` pill in the version menu and in Versions \& Sections.
 
 Unpublishing or deleting your only published version takes your docs site offline until you publish a version again.
 
@@ -80,10 +81,9 @@ Unpublishing or deleting your only published version takes your docs site offlin
 
 To delete a version:
 
-1. Open Manage Versions.
-2. Select the version to delete.
-3. In the Danger zone card, click **Delete version**.
-4. Confirm your deletion.
+1. Open the version's settings.
+2. In the Danger zone card, click **Delete version**.
+3. Confirm your deletion.
 
 {% callout type="warning" title="Warning" %}
 Once a version is deleted, it cannot be retrieved back.
@@ -93,7 +93,7 @@ Once a version is deleted, it cannot be retrieved back.
 
 To change a version order in the picker:
 
-- Open Manage Versions.
+- Open **Settings**, then **Versions \& Sections**.
 - Drag the version from the handle {% icon classes="fas fa-grip-vertical" /%}.
 - Drop the version in the desired place.
 
@@ -137,11 +137,10 @@ This also applies to changes made using the [API](/v1.0/api/ref).
 
 To lock or unlock a version:
 
-- Open Manage Versions.
-- Select the version.
-- In the Visibility card, toggle **Locked**.
+- In the page bar, open the version menu and choose **Manage versions**, then **Lock version** or **Unlock version**.
+- Or, in the version's settings, toggle **Locked** in the Editing card.
 
-A `Locked` pill shows on the version menu and in the Manage Versions list. The Save draft and Publish buttons in pages are replaced by a disabled "Locked" button.
+A `Locked` pill shows in the version menu and in Versions \& Sections. The Save draft and Publish buttons in pages are replaced by a disabled "Locked" button.
 
 ## Version Reports
 
@@ -157,6 +156,5 @@ Version reports can be downloaded which includes a list of all pages with the fo
 
 To download a version report:
 
-- Open Manage Versions.
-- Select the version.
-- In the Lifecycle card, click **Download** next to Pages report.
+- Open the version's settings.
+- In the Reports card, click **Download CSV** next to Pages report.

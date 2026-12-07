@@ -13,33 +13,29 @@ tags:
 
 See [Uploading References](../uploading-references.md) to learn how to add an API reference to your version.
 
-## Manage Sections
+## API Reference Settings
 
-API references and documentation sections live on the same **Manage Sections** page. To open it:
+API references are picked in the same section menu as documentation sections, in the editor's page bar. With an API reference open, **Manage sections** {% icon classes="fas fa-cog" /%} in that menu holds its actions and its **Section settings**.
 
-- In the editor top navigation, click on the section menu.
-- Click the settings {% icon classes="fas fa-cog" /%} cog.
-
-The left list groups sections under **Documentation** and **API Reference** headers. Select an API reference to see and edit its settings on the right.
+Every API reference is also listed in **Settings**, under **Versions \& Sections**, beneath the version it belongs to. Click **Settings** on its row to open its settings.
 
 ## Creating API References
 
 To create an API reference:
 
-1. Open the section menu in the top navigation.
-2. Under the API Reference group, click **+ New API reference**.
+1. In the page bar, open the section menu.
+2. Click **New API reference**.
 3. Choose one:
    - **Create from scratch**: start with an empty OpenAPI definition.
-   - **Upload OpenAPI definition**: upload an existing file. See [Uploading References](../uploading-references.md).
+   - **Upload OpenAPI**: upload an existing file. See [Uploading References](../uploading-references.md).
    - **Merge references**: combine two or more existing references. See [Merging API Definitions](../merge-api-definitions.md).
 
 ## Deleting API References
 
 To delete an API reference:
 
-- Open Manage Sections.
-- Select the API reference.
-- In the Danger zone card, click **Delete section**.
+- Open the API reference's settings.
+- In the Danger zone card, click **Delete reference**.
 - Confirm your deletion.
 
 {% callout type="warning" title="Warning" %}
@@ -50,10 +46,8 @@ Once an API reference is deleted, it cannot be retrieved back.
 
 To change an API reference order in the picker:
 
-- Open Manage Sections.
-- Drag the reference in the left list from the handle {% icon classes="fas fa-grip-vertical" /%}.
+- Open **Settings**, then **Versions \& Sections**.
+- Drag the reference from the handle {% icon classes="fas fa-grip-vertical" /%}.
 - Drop the reference in the desired place.
-
-You can only reorder within the API Reference group; drag-and-drop between Documentation and API Reference is not supported.
 
 If the reference is ordered first, is published and there are no documentations, then it will be the default reference to load for your readers.
