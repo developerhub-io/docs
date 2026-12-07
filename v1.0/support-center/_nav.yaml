@@ -238,6 +238,8 @@ items:
         icon: magnifying-glass
         items:
           - using-search/enterprise-search
+      - page: page-views
+        icon: chart-column
       - page: search-analytics
         icon: chart-line
       - page: feedback

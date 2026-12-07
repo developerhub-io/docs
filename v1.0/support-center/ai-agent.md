@@ -97,7 +97,7 @@ Deleting the label from your message removes the mention again.
 
 ### What the agent can read
 
-Beyond your pages, AI Agent can look at [search analytics](search-analytics.md) to find the terms readers searched for and found nothing for, read the [feedback](feedback.md) readers left on your pages, ratings and written comments alike, check every link in a version at once, and list the pages that link to a page before it changes it.
+Beyond your pages, AI Agent can look at [search analytics](search-analytics.md) to find the terms readers searched for and found nothing for, see which pages are [viewed](page-views.md) the most, read the [feedback](feedback.md) readers left on your pages, ratings and written comments alike, check every link in a version at once, and list the pages that link to a page before it changes it.
 
 ## Stopping a run
 

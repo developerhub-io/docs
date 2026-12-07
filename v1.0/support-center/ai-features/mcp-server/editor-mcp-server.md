@@ -341,6 +341,22 @@ Reads what readers [search for](../../search-analytics.md) in your published doc
 {% /row %}
 {% row %}
 {% cell colwidth=[273] %}
+`get_most_viewed_pages`
+{% /cell %}
+{% cell %}
+Lists the pages of your published docs that are [viewed](../../page-views.md) the most, with who read them.
+{% /cell %}
+{% /row %}
+{% row %}
+{% cell colwidth=[273] %}
+`get_page_views`
+{% /cell %}
+{% cell %}
+Reads how many views one page got, and who read it.
+{% /cell %}
+{% /row %}
+{% row %}
+{% cell colwidth=[273] %}
 `get_project_feedback`
 {% /cell %}
 {% cell %}
@@ -380,6 +396,6 @@ An image already on the web needs no upload, since a page can show it by its add
 
 ## Analytics and feedback
 
-Three tools read what your readers did rather than what your pages say, so you can ask an agent what to write next as well as ask it to write.
+Five tools read what your readers did rather than what your pages say, so you can ask an agent what to write next as well as ask it to write.
 
-`get_search_analytics` returns what readers [searched for](../../search-analytics.md), defaulting to the terms that found nothing, which is the quickest way to spot a topic you have not covered. `get_project_feedback` and `get_page_feedback` return the ratings and comments readers left, across a project or on one page. Ratings with no comment written on them are left out by default, since the totals already count them.
+`get_search_analytics` returns what readers [searched for](../../search-analytics.md), defaulting to the terms that found nothing, which is the quickest way to spot a topic you have not covered. `get_most_viewed_pages` and `get_page_views` return which pages are [viewed](../../page-views.md) the most and how many views one page got, split by who read them. `get_project_feedback` and `get_page_feedback` return the ratings and comments readers left, across a project or on one page. Ratings with no comment written on them are left out by default, since the totals already count them.

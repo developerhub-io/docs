@@ -39,7 +39,9 @@ Force editors to annotate the changes to be saved. This helps you keep a clean h
 
 The docs digest is a recurring email to the project's admins and publishers covering what needs your attention: [broken links](../writing-documentation/page-linking.md#listing-broken-links), [searches that came back with nothing](../search-analytics.md), and the [feedback](../feedback.md) readers left. It also lists pages edited recently but still unpublished, and [comments](../comments.md) nobody has resolved.
 
-Each section carries a button that opens [AI Agent](../ai-agent.md) with the request already written, so repairing the links or drafting the missing pages starts from the email itself. Nothing in your documentation changes until you send it and approve what comes back.
+For context, it shows how many [page views](../page-views.md) your readers made over the same period, how many came from AI agents and clients, and the three pages they read the most.
+
+Most sections carry a button that opens [AI Agent](../ai-agent.md) with the request already written, so repairing the links or drafting the missing pages starts from the email itself. Nothing in your documentation changes until you send it and approve what comes back.
 
 To choose how often it arrives:
 
