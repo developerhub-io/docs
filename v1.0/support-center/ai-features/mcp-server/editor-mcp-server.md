@@ -9,7 +9,7 @@ keywords:
 tags: ai
 ---
 
-The **Editor MCP server** lets your team edit a project from an AI client. Connect Claude, Cursor, Codex, or any other MCP-compatible agent, and it can find your pages, read them, write them, publish them, and check them for broken links without you leaving the tool you are already working in.
+The **Editor MCP server** lets your team edit a project from an AI client. Connect Claude, ChatGPT, Cursor, Codex, or any other MCP-compatible agent, and it can find your pages, read them, write them, publish them, and check them for broken links without you leaving the tool you are already working in.
 
 This is the counterpart to the [Reader MCP Server](reader-mcp-server.md). That one exposes your published docs so an agent can search them; this one exposes the editor so an agent can change them.
 
@@ -32,6 +32,10 @@ Turning the setting off again stops AI clients from working in the project.
 ### Claude
 
 %product% is in Claude's [connector directory](https://claude.ai/directory/connectors/developerhub). In Claude, open **Plugins** in the sidebar, search for **%product%**, open it and click **Connect**. Claude then asks you to [sign in](#signing-in) to %product% and approve access.
+
+### ChatGPT
+
+%product% is in ChatGPT's [plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6afdaa2b80f48191a367e9466d11a6e8). In ChatGPT, open **Plugins** in the sidebar, search for **%product%**, open it and click **Install plugin**. ChatGPT then asks you to [sign in](#signing-in) to %product% and approve access.
 
 ### Claude Code, Codex, Cursor and other clients
 
