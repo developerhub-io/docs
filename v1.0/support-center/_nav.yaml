@@ -230,7 +230,7 @@ items:
         icon: screwdriver-wrench
       - link:
           title: 'Our APIs'
-          url: /api/ref
+          url: /api
         icon: plug
   - category: 'Search & Insights'
     items:
