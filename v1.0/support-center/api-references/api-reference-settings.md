@@ -50,8 +50,6 @@ On by default for a new API Reference. When **One endpoint per page** is on, rea
 
 Turn it off to stack every endpoint on a single page. An existing API Reference keeps the layout it already has.
 
-While it is on, each endpoint has its own address, `https://<project>/<reference>/<endpoint>`, which search engines list as a page of its own. Links to an endpoint keep working whichever way this is set, including older ones ending in `#<endpoint>`.
-
 While this is on, **Expandable** ([Allow Tags to Expand](api-reference-settings.md#allow-tags-to-expand)) has no effect, since only one endpoint is ever on screen.
 
 ## Allow Tags to Expand
