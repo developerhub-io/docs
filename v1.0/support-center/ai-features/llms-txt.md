@@ -31,6 +31,8 @@ For projects with a basepath: `https://<project-url>/<basepath>/llms.txt`.
 
 If your project has more than one version, each published version has its own `llms.txt`. The one above covers the [default version](../project-settings/managing-versions.md#ordering-versions). For any other version, add its slug before `llms.txt`, for example `https://<project-url>/v2.0/llms.txt`. Each file links to the others.
 
+Under its title, `llms.txt` has a one-line summary of your docs. It is your [landing page](../landing-page.md#managing-landing-pages)'s description, or, when the landing page is off, the **Description** in your first [documentation section](../project-settings/managing-documentation.md)'s settings.
+
 {% callout title="Info" %}
 `llms.txt` is updated every 5 minutes
 {% /callout %}
@@ -42,6 +44,8 @@ When llms.txt is enabled, pages are also readable in markdown format if `.md` is
 [https://docs.developerhub.io/support-center/llms-txt.md](https://docs.developerhub.io/support-center/llms-txt.md)
 
 An AI assistant that fetches one of your pages because someone asked it about your docs is given the markdown at the page's own URL, without the `.md`. Assistants such as ChatGPT, Claude, and Perplexity read your docs this way; crawlers that index the web for search or training still get the page itself.
+
+Every page also tells AI agents where to find `llms.txt` and the page's markdown, in a line that readers do not see.
 
 A documentation section's URL answers with a list of the pages inside it, so an assistant can find its way around before reading anything.
 

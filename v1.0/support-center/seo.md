@@ -87,6 +87,8 @@ Where to find them depends on how your docs are hosted. Examples:
 
 If you are [hosting under an existing website](hosting.md#hosting-under-an-existing-website), the sitemap and robots endpoints live under the documentation base path on the custom domain (and are also available on the subdomain).
 
+If you publish more than one version and **Only Index Default Version** is off, `sitemap.xml` is an index that points to one sitemap per version.
+
 {% callout title="Info" %}
 Sitemaps are generated every 6 hours.
 {% /callout %}
