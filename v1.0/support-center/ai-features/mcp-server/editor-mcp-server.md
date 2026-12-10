@@ -23,7 +23,7 @@ Only project admins can turn the Editor MCP server on or off.
 - Under **Editor MCP server**, turn on **Editor MCP server**.
 - Click **Save changes** in the top menu.
 
-It can take up to 5 minutes for the change to take effect. Once the setting is saved on, the card expands to show the connection details for your AI client.
+Once the setting is saved on, the card expands to show the connection details for your AI client.
 
 Turning the setting off again stops AI clients from working in the project.
 
