@@ -9,6 +9,8 @@ items:
         icon: sitemap
       - page: quick-switcher
         icon: right-left
+      - page: find-and-replace
+        icon: magnifying-glass
       - page: keyboard-shortcuts
         icon: bolt
   - category: 'Writing & Structure'

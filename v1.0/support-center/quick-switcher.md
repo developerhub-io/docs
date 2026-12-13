@@ -9,13 +9,9 @@ keywords:
 tags: 
 ---
 
-As your documentation grows in size, finding the pages through a long index becomes harder. Quick switcher helps you find content easier.
+As your documentation grows in size, finding the pages through a long index becomes harder. Quick switcher takes you to any page, API reference, changelog or setting by its name.
 
-Quick switcher is able to perform the following:
-
-- **Find Page**: Search for a page or an API reference by title or slug (case insensitive).
-- **Find Text**: Search for text in pages only (case insensitive).
-- **Find \& Replace**: Finds text in pages and replaces it (case sensitive).
+{% image url="../../assets/quick-switcher-find-page.png" /%}
 
 {% callout title="Info" %}
 This is only available in the editor. Your readers can use the global search directly.
@@ -25,38 +21,12 @@ This is only available in the editor. Your readers can use the global search dir
 
 To open quick switcher, click the search {% icon classes="fas fa-search" /%} button in the editor top navigation or hit {% key key="⌘" /%}/{% key key="Ctrl" /%} + {% key key="K" /%}. Type in your search and hit Enter to choose the best result.
 
-The quick switcher also indexes Project Settings, Account Settings and Organisation Settings panes. Type something like "redirects" or "passkeys" to jump straight to the right pane.
+## What can you find?
 
-## Search Mode: Find Page
+- **Pages** in the version you're on, by title or slug.
+- **API references** and **changelogs**, by title.
+- **Settings and Insights**: type something like "redirects" or "passkeys" to jump straight to the right pane.
 
-Find page searches through all pages and API references by title and slug in the version you're on. Typo-tolerance search is used here.
+The search is typo tolerant, and upper and lower case make no difference.
 
-{% image url="../../assets/quick-switcher-find-page.png" /%}
-
-## Search Mode: Find Text
-
-Find text searches through all pages in the version you're on for text. Search is performed on [Markdoc](exporting-documentation.md#markdoc) format and is not case sensitive.
-
-{% image url="../../assets/quick-switcher-find-text.png" /%}
-
-## Search Mode: Find \& Replace
-
-Find \& replace searches through all pages in the version you're on for text, and allows you to replace the text directly. Search is performed on [Markdoc](exporting-documentation.md#markdoc) format and is case sensitive.
-
-All occurrences that can be replaced would be shown to you prior to replacing them.
-
-{% image url="../../assets/quick-switcher-find-replace.png" /%}
-
-{% callout type="warning" title="Warning" %}
-Once text is replaced, there is no way to undo the operation. Check all occurrences and verify that you wish for ALL occurrences to be replaced before continuing.
-{% /callout %}
-
-## Notes about Quick Switcher
-
-Find Text and Find \& Replace search through [Markdoc](exporting-documentation.md#markdoc) format, with this come a few notes:
-
-- Search performed is exact text search. This means that it is not typo tolerant.
-- To search in formatted text like "pied **piper**", you'd need to search for `pied **piper**`. Searching for `pied piper` will not yield results.
-- Text in [blocks](writing-documentation/blocks.md) is also searched. Text in [Custom HTML](custom-html.md) and [Synced Blocks](synced-blocks.md) among other dynamic blocks is not searched.
-- Text in links is not searched.
-- Text in [inline blocks](writing-documentation/blocks.md#inline-blocks) is not searched.
+To search the text inside your pages, use [Find \& Replace](find-and-replace.md).

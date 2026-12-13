@@ -166,8 +166,28 @@ Remove formatting
 {% /cell %}
 {% cell %}
 Open [quick switcher](quick-switcher.md).
-
-Cycles between Find Page and Find Text in quick switcher.
+{% /cell %}
+{% /row %}
+{% row %}
+{% cell %}
+{% key key="⌘" /%} + {% key key="F" /%}
+{% /cell %}
+{% cell %}
+{% key key="Ctrl" /%} + {% key key="F" /%}
+{% /cell %}
+{% cell %}
+Open [Find \& Replace](find-and-replace.md). With your cursor in a page, find text in that page; press it again to look in all pages.
+{% /cell %}
+{% /row %}
+{% row %}
+{% cell %}
+{% key key="^" /%} + {% key key="H" /%}
+{% /cell %}
+{% cell %}
+{% key key="Ctrl" /%} + {% key key="H" /%}
+{% /cell %}
+{% cell %}
+Find and replace text in the page you're in.
 {% /cell %}
 {% /row %}
 {% row %}
