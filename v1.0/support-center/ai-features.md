@@ -11,7 +11,7 @@ tags: ai
 
 We offer a range of AI features designed to streamline your tasks and enhance efficiency.
 
-By default, all features are disabled and require activation by an admin. You will find them under Project Settings → **AI** → **AI Agents \& MCP**, split across an **Editor** tab for the features your team uses and a **Readers** tab for what your readers' AI tools can do with your documentation.
+Admins can turn each feature on or off under Project Settings → **AI** → **AI Agents \& MCP**, split across an **Editor** tab for the features your team uses and a **Readers** tab for what your readers' AI tools can do with your documentation.
 
 The features are:
 

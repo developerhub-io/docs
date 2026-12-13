@@ -33,13 +33,13 @@ Select text in the editor, then pick a function from the **AI** button at the le
 
 ## Enabling AI Writing Tools
 
-AI Writing Tools are disabled by default and must be enabled by an admin. To enable them:
+An admin can turn AI Writing Tools on or off:
 
 - Open Project Settings → **AI** → **AI Agents \& MCP**, then the **Editor** tab.
-- Under **Writing**, turn on **AI in the editor**.
+- Under **Writing**, turn **AI in the editor** on or off.
 - Click **Save changes** in the top menu.
 
-**AI in the editor** is a single switch over every AI that works on your docs, so it turns on [AI Agent](../ai-agent.md) at the same time.
+**AI in the editor** is a single switch over every AI that works on your docs, so it turns [AI Agent](../ai-agent.md) on or off at the same time.
 
 ## Using AI Writing Tools
 

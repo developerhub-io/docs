@@ -15,10 +15,10 @@ In %product%, AI can automatically annotate the history of every page, making it
 
 ## Enabling AI Commit Messages
 
-AI commit messages are disabled by default and must be enabled by an admin. To enable AI commit messages:
+An admin can turn AI commit messages on or off:
 
 - Open Project Settings → **AI** → **AI Agents \& MCP**, then the **Editor** tab.
-- Under **Writing**, turn on **AI commit messages**.
+- Under **Writing**, turn **AI commit messages** on or off.
 - Click **Save changes** in the top menu.
 
 Every content change will have its page history annotated by AI.

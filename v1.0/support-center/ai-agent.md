@@ -21,13 +21,13 @@ The conversation, the staged changes, and the change under review
 
 ## Who can use AI Agent
 
-AI Agent needs a plan that includes AI features, and an admin has to switch it on:
+AI Agent needs a plan that includes AI features. An admin can switch it on or off:
 
 - Open Project Settings → **AI** → **AI Agents \& MCP**.
-- On the **Editor** tab, under **Writing**, turn on **AI in the editor**.
+- On the **Editor** tab, under **Writing**, turn **AI in the editor** on or off.
 - Click **Save changes** in the top menu.
 
-**AI in the editor** is the master switch for every AI that works on your docs, so it also turns on [AI Writing Tools](writing-documentation/ai-writer.md) and the agent that fixes and edits your OpenAPI spec. Off means no editor AI at all.
+**AI in the editor** is the master switch for every AI that works on your docs, so it also turns [AI Writing Tools](writing-documentation/ai-writer.md) on or off, along with the agent that fixes and edits your OpenAPI spec. Off means no editor AI at all.
 
 Writers and above can then use it. Saving and publishing in one step, deleting anything, changing a page's sidebar icon, and editing a changelog post that already exists all need the publisher role, so a writer may be able to edit something they cannot remove.
 
