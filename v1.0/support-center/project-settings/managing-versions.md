@@ -138,7 +138,7 @@ This also applies to changes made using the [API](/v1.0/api/ref).
 To lock or unlock a version:
 
 - In the page bar, open the version menu and choose **Manage versions**, then **Lock version** or **Unlock version**.
-- Or, in the version's settings, toggle **Locked** in the Editing card.
+- Or, in the version's settings, toggle **Locked** in the Editing card and click **Save changes** in the top menu.
 
 A `Locked` pill shows in the version menu and in Versions \& Sections. The Save draft and Publish buttons in pages are replaced by a disabled "Locked" button.
 

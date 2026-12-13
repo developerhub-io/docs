@@ -25,13 +25,13 @@ To create a changelog:
 - Open the changelog menu next to it and click **New changelog**.
 - Give it a title and click **Create**.
 
-To change the changelog's path and description, choose **Manage changelogs** {% icon classes="fas fa-cog" /%} in the same menu. It opens **Settings**, then **Changelogs**, where every changelog in the project is listed.
+To change the changelog's title, path and description, choose **Manage changelogs** {% icon classes="fas fa-cog" /%} in the same menu. It opens the changelog's settings; click **Save changes** in the top menu when you are done. Every changelog in the project is listed in **Settings**, under **Changelogs**.
 
 ## Placing a Changelog in the Navigation
 
 A changelog can sit inside a [navigation group](customising-visuals/top-navigation-bar.md#navigation-structure), alongside the documentation sections and API references it belongs with, rather than on its own in the top navigation bar.
 
-Open **Settings**, then **Changelogs**, select the changelog, and pick a group next to **Navigation group**. Choose **None** to take it out again. A changelog can be in one group at a time.
+Open the changelog's settings, pick a group next to **Navigation group**, and click **Save changes** in the top menu. Choose **None** to take it out again. A changelog can be in one group at a time.
 
 ## Adding a Post
 

@@ -35,7 +35,7 @@ Access-Control-Max-Age: 86400
 
 ## Enabling the API Playground
 
-To enable the API Playground for an API Reference, open the API reference's [settings](project-settings/managing-api-references.md#api-reference-settings) and turn on **Show API Playground** in the API Playground card.
+To enable the API Playground for an API Reference, open the API reference's [settings](project-settings/managing-api-references.md#api-reference-settings), turn on **Show API Playground** in the API Playground card, and click **Save changes** in the top menu.
 
 ## API Playground Support
 
@@ -60,7 +60,7 @@ For example:
 
 `https://docs.developerhub.io/$reader-oauth2`.
 
-Once this is set up, you may enable OAuth 2.0 authentication by turning on **OAuth2 authentication** in the same API Playground card. It only applies while the API Playground is shown.
+Once this is set up, you may enable OAuth 2.0 authentication by turning on **OAuth2 authentication** in the same API Playground card and saving. It only applies while the API Playground is shown.
 
 {% image url="../../assets/try-it-out-oauth2.png" /%}
 

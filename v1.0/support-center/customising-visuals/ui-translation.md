@@ -92,6 +92,7 @@ To specify in which language should the UI text show in:
 
 - Open the documentation's [section settings](../project-settings/managing-documentation.md#section-settings).
 - In the Display card, next to **Locale**, select the language to translate the UI text to.
+- Click **Save changes** in the top menu.
 
 Each documentation can have its own translation. On a project using [Translation](../localisation.md), the interface follows the language each reader picks instead, and this setting is not used.
 

@@ -82,6 +82,7 @@ To keep a documentation section or API reference in your source language only:
 
 1. Open the [section settings](project-settings/managing-documentation.md#section-settings) of the documentation section or API reference.
 2. Under **Translation**, switch off **Translate this section** (or **Translate this API reference**).
+3. Click **Save changes** in the top menu.
 
 Its pages then show in your source language whichever language a reader picks.
 

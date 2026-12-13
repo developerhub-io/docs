@@ -21,6 +21,7 @@ You may manually set a description for your Documentation. The description will 
 
 - Open the documentation's [section settings](project-settings/managing-documentation.md#section-settings).
 - In the Identity card, edit **Description**.
+- Click **Save changes** in the top menu.
 
 ## Collapsible Index
 
@@ -30,6 +31,7 @@ If your documentation has a long index, you might want to consider setting the i
 
 - Open the documentation's [section settings](project-settings/managing-documentation.md#section-settings).
 - In the Display card, turn on **Collapse parent page indices**.
+- Click **Save changes** in the top menu.
 
 {% callout title="Only in live mode" %}
 The index will always be expanded in edit mode. This setting only has an effect in live mode.
@@ -43,6 +45,7 @@ To change this behaviour and allow categories to be collapsed:
 
 - Open the documentation's [section settings](project-settings/managing-documentation.md#section-settings).
 - In the Display card, turn on **Collapse categories**.
+- Click **Save changes** in the top menu.
 
 {% callout title="Manually Toggle Categories?" %}
 If you want the categories to be manually toggle-able, add a [HEAD tag](custom-javascript.md) containing a script with `window.settings.categoryToggle = true`.
@@ -54,6 +57,7 @@ To enable your readers to see who updated the page last, and when was it updated
 
 - Open the documentation's [section settings](project-settings/managing-documentation.md#section-settings).
 - In the Display card, set **Show last-updated** to one of **Disabled**, **Date \& author** or **Date only**.
+- Click **Save changes** in the top menu.
 
 {% image url="../../assets/reader-last-updated.png" %}
 Date only, shown at the foot of the page

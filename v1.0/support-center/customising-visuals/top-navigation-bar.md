@@ -30,7 +30,7 @@ To use navigation groups, first they need to be created. Then, documentation sec
 
 To create a navigation group:
 
-1. Open Project Settings → **Content** → **Navigation Groups**.
+1. Open Project Settings → **Structure** → **Navigation Groups**.
 2. Click **Create group**.
 3. Give it a title and click **Create**.
 
@@ -40,8 +40,9 @@ Now to assign a documentation section or an API reference to the navigation grou
 
 1. Open the [section settings](../project-settings/managing-documentation.md#section-settings) of the documentation or API reference.
 2. In the Display card, next to **Navigation group**, assign a navigation group.
+3. Click **Save changes** in the top menu.
 
-To assign a [changelog](../changelogs.md) instead, open **Settings**, then **Changelogs**, select the changelog, and pick a group next to **Navigation group**. Choose **None** to take it back out. A changelog can belong to one group at a time.
+To assign a [changelog](../changelogs.md#placing-a-changelog-in-the-navigation) instead, do the same in the changelog's settings. Choose **None** to take it back out. A changelog can belong to one group at a time.
 
 ### Navigation Group Icons
 
@@ -49,7 +50,7 @@ A navigation group can carry an icon, shown beside its label in the top navigati
 
 {% image url="../../../assets/navigation-group-icons.png" /%}
 
-To set one, open Project Settings → **Content** → **Navigation Groups** and click **Add group icon** in the group's Actions column (it reads **Change group icon** once one is set). The picker is the same one used for [sidebar icons](../structuring-documentation/index-icons.md), so you can choose a Font Awesome icon or upload your own image.
+To set one, open Project Settings → **Structure** → **Navigation Groups** and click **Add group icon** in the group's Actions column (it reads **Change group icon** once one is set). The picker is the same one used for [sidebar icons](../structuring-documentation/index-icons.md), so you can choose a Font Awesome icon or upload your own image.
 
 {% callout title="Info" %}
 If a documentation section or an API reference is not assigned to a navigation group, it will show up at the end of the tab list. If you wish for the documentation section or API reference to show up in a different order, create a navigation group and assign the documentation section or API reference to it. If a navigation group only contains one documentation section or API reference, it will show as a link tab, not as a dropdown.
