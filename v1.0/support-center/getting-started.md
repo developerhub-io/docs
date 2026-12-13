@@ -48,7 +48,7 @@ And there is a lot more besides 💛
 Explore more below:
 
 {% cards %}
-{% card title="First Steps" text="Sign up, create your project and publish your first page" link="getting-started/first-steps.md" /%}
+{% card title="First Steps" text="Sign up, bring your docs and choose how your team writes" link="getting-started/first-steps.md" /%}
 {% card title="Importing Documentation" text="Bring your existing docs across from your current tool" link="importing-documentation.md" /%}
 {% card title="Formatting Text" text="Toolbar, Markdown and keyboard shortcuts" link="writing-documentation/formatting-text.md" /%}
 {% card title="Blocks" text="Callouts, tabs, code, images, tables and more" link="writing-documentation/blocks.md" /%}
