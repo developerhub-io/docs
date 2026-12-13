@@ -9,7 +9,7 @@ keywords:
 tags: ai
 ---
 
-The **Editor MCP server** lets your team edit a project from an AI client. Connect Claude, ChatGPT, Cursor, Codex, or any other MCP-compatible agent, and it can find your pages, read them, write them, publish them, and check them for broken links without you leaving the tool you are already working in.
+The **Editor MCP server** lets your team edit a project from an AI client. Connect Claude, ChatGPT, Cursor, Codex, or any other MCP-compatible agent, and it can find your pages, read them, write them, publish them and check them for broken links, and create and publish your API references, without you leaving the tool you are already working in.
 
 This is the counterpart to the [Reader MCP Server](reader-mcp-server.md). That one exposes your published docs so an agent can search them; this one exposes the editor so an agent can change them.
 
@@ -140,7 +140,7 @@ Lists the documentation sections in a version, and whether each is published.
 `list_api_references`
 {% /cell %}
 {% cell %}
-Lists the API references in a version.
+Lists the API references in a version, whether readers see each, and whether it has a draft not yet published.
 {% /cell %}
 {% /row %}
 {% row %}
@@ -289,10 +289,34 @@ Adds an image file from the agent's machine to the [Image Library](../../image-l
 {% /row %}
 {% row %}
 {% cell colwidth=[273] %}
+`create_api_reference`
+{% /cell %}
+{% cell %}
+Creates an [API reference](../../api-references.md) from an OpenAPI spec, as a draft that readers do not see until it is published. See [API references](#api-references).
+{% /cell %}
+{% /row %}
+{% row %}
+{% cell colwidth=[273] %}
 `edit_api_reference`
 {% /cell %}
 {% cell %}
-Replaces the draft OpenAPI spec of an [API reference](../../api-references.md).
+Replaces the draft OpenAPI spec of an API reference.
+{% /cell %}
+{% /row %}
+{% row %}
+{% cell colwidth=[273] %}
+`publish_api_reference`
+{% /cell %}
+{% cell %}
+Publishes an API reference's draft spec, replacing what readers see. The spec it replaces comes back only from the reference's history in the editor. A new or unpublished reference is shown to readers.
+{% /cell %}
+{% /row %}
+{% row %}
+{% cell colwidth=[273] %}
+`unpublish_api_reference`
+{% /cell %}
+{% cell %}
+Unpublishes an API reference, keeping its spec and draft.
 {% /cell %}
 {% /row %}
 {% row %}
@@ -397,6 +421,12 @@ The server carries the answer with it. `get_markdoc_syntax` returns the dialect 
 `upload_image` adds an image file from the agent's machine to the project's [Image Library](../../image-library.md), ready to show on a page. The agent uploads the file itself with a command such as `curl`, so it needs a shell that can reach Amazon S3. An AI client without one, such as a chat app, cannot add images: add them in the editor instead.
 
 An image already on the web needs no upload, since a page can show it by its address.
+
+## API references
+
+An agent can create an [API reference](../../api-references.md) from an OpenAPI spec, such as the one in your code repository, and update it whenever the spec changes. `create_api_reference` and `edit_api_reference` both save the spec as a draft, which readers do not see until `publish_api_reference` publishes it.
+
+A large spec goes up as a file, the same way as [an image](#adding-images), so the agent needs a shell that can reach Amazon S3. An AI client without one can still send a small spec as text.
 
 ## Analytics and feedback
 
