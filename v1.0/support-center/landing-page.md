@@ -30,7 +30,7 @@ To open the designer, do any of the following:
 
 - In the editor's page bar, open the first menu and choose **Landing pages**. This opens the main landing page in the designer.
 - Open the landing page menu next to it to switch between the main landing page and your custom pages.
-- From [Manage Landing Pages](landing-page.md#managing-landing-pages), select a page and click **Edit design**.
+- In **Settings**, under [Landing Pages](landing-page.md#managing-landing-pages), open a page's **…** menu and choose **Open in editor**.
 
 {% image url="../../assets/73d1e6060d8b29f8dcb326d106f1610c3b1250a7.png" %}
 The landing page designer
@@ -130,7 +130,7 @@ With nothing selected (click an empty area or press `Esc`), the inspector shows 
 - **Page width**: Narrow, Default, or Wide.
 - **Background**: Subtle, None, or Gradient.
 
-The page's title and meta description are set on the [Manage Landing Pages](landing-page.md#managing-landing-pages) screen.
+The page's title, path and meta description are in [its settings](landing-page.md#managing-landing-pages). To open them, click **Settings** at the foot of the inspector.
 
 ## Drafts and Publishing
 
@@ -140,7 +140,7 @@ Your changes are saved automatically as a **draft**, which is not visible to rea
 - Use **Save draft** to keep working without publishing.
 - **Discard** a draft to roll back to the last published version.
 
-To see the page as a reader would, click **View** (on the Manage Landing Pages screen) or **View Landing Page** in the top navigation. It opens in a new tab.
+To see the page as a reader would, click **View Landing Page** in the top bar. It opens in a new tab.
 
 ## Custom Pages
 
@@ -149,24 +149,31 @@ Custom pages are additional landing pages that live at a path of your choosing. 
 To create one:
 
 1. In the editor's page bar, open the first menu and choose **Landing pages**.
-2. Open the landing page menu next to it and click **New landing page**, or click **New custom page** on [Manage Landing Pages](landing-page.md#managing-landing-pages).
+2. Open the landing page menu next to it and click **New landing page**.
 3. Enter the path the page should live on, such as `pricing` (omit your project's basepath if you have one).
 4. The page opens in the designer, ready to build.
 
 ## Managing Landing Pages
 
-The **Manage Landing Pages** screen lists the main landing page and all your custom pages, and is where you change everything other than the design itself. To open it, choose **Manage landing pages** {% icon classes="fas fa-cog" /%} in the landing page menu of the page bar.
+Every landing page is listed in **Settings**, under **Landing Pages**: the main landing page first, then your custom pages. Click **Settings** on a page's row to change everything other than its design.
 
-{% image url="../../assets/9687dd4023a7c594d2972b13373908cf00aa2de3.png" %}
-Manage Landing Pages
+From the editor, choose **Manage landing pages** {% icon classes="fas fa-cog" /%} in the landing page menu of the page bar to open the settings of the page you are on.
+
+{% image url="../../assets/settings-landing-pages.png" %}
+Landing Pages in Settings
 {% /image %}
 
-For each page you can:
+In a page's settings you can change:
 
-- Edit the **title** and **description** (the meta description used by search engines).
-- **Enable or disable** it. A disabled page is hidden from readers.
-- Open the designer with **Edit design**, or **View** the published page.
-- For custom pages: change the **path**, mark it as the [404 page](landing-page.md#404-page), or **delete** it.
+- **Title** and **Description** (the meta description used by search engines).
+- **Path**, for a custom page.
+- **Enabled**: when it is off, readers can't open the page.
+- **Use as 404 page**, for a custom page. See [404 Page](landing-page.md#404-page).
+- **Use custom HTML page**: see [Custom HTML](landing-page.md#custom-html).
+
+Click **Save changes** in the top menu when you are done.
+
+To delete a custom page, click **Delete landing page** in the Danger zone card. This cannot be undone.
 
 ## 404 Page
 
@@ -174,8 +181,9 @@ A custom page can be designated as your project's 404 page. When a reader visits
 
 To set one up:
 
-1. Open **Manage Landing Pages** and select the custom page you want to use.
-2. Under **Routing**, toggle **Use as 404 page**.
+1. Open the [settings](landing-page.md#managing-landing-pages) of the custom page you want to use.
+2. In the Display card, turn on **Use as 404 page**.
+3. Click **Save changes** in the top menu.
 
 When a page is used as the 404 page, its own path is ignored.
 

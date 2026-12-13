@@ -26,15 +26,17 @@ A custom landing page built from HTML
 
 To switch a landing page to custom HTML:
 
-- Open [Manage Landing Pages](../landing-page.md#managing-landing-pages) and select the page (the main landing page or a custom page).
-- Under **Customise**, turn on **Use custom HTML page**.
-
-To modify the landing page HTML:
-
-- Click **Edit HTML**.
+- Open the page's [settings](../landing-page.md#managing-landing-pages) (the main landing page or a custom page).
+- In the Display card, turn on **Use custom HTML page**.
+- Click **Save changes** in the top menu.
 
 {% image url="../../../assets/landing-page-custom-html-toggle.png" /%}
 
+Your block-based design is kept. Turn the toggle off to go back to it.
+
+To modify the landing page HTML:
+
+- In the page's settings, click **Open in editor**, then **Edit HTML**.
 - Paste or type in the HTML that will make your custom landing page. Click **Save draft**. This saves the HTML in draft mode, so you can test it out.
 - To publish it to readers, click **Save \& publish**.
 - To throw away unpublished draft changes, click **Revert**. It shows while a draft is pending.

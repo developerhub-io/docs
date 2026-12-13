@@ -28,7 +28,7 @@ Project Settings is organised into groups. Each group contains panes:
 - **Customisation**: Logo, favicon, top navigation links, colours, font, theme, [Custom CSS](customising-visuals/custom-css.md), [Custom Footer](customising-visuals/custom-footer.md), [HEAD tags](custom-javascript.md).
 - **Access**: [Password](private-docs.md#password-protect-set-up), [email](private-docs/email-invite.md), [SSO](private-docs/reader-single-sign-on.md) and [JWT](private-docs/custom-login.md) access.
 - **Feedback**: [Reader feedback and AI moderation](feedback.md#feedback-settings).
-- **Structure**: [Versions \& Sections](project-settings/managing-versions.md#version-settings), [Navigation Groups](customising-visuals/top-navigation-bar.md#navigation-structure), [Changelogs](changelogs.md).
+- **Structure**: [Versions \& Sections](project-settings/managing-versions.md#version-settings), [Navigation Groups](customising-visuals/top-navigation-bar.md#navigation-structure), [Landing Pages](landing-page.md#managing-landing-pages), [Changelogs](changelogs.md).
 - **Content**: [Glossary](glossary.md), [Project Variables](variables.md), [Page Tags](tags.md), [Audiences](conditional-content.md), [Translation](localisation.md).
 - **Developers**: [API Keys](project-settings/api-key.md), [Integrations](integrations.md) (Slack, GitHub, Intercom, Google Analytics), [Docs Sync](github-sync.md).
 - **AI**: [AI Agents \& MCP](ai-features.md), [Self-Updating Docs](self-updating-docs.md).
