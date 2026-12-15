@@ -39,4 +39,6 @@ Your team's own visits are counted too. Counting sets no cookie and stores no IP
 
 Page views is a tab of [Insights](collaboration/dashboard.md). Click **Insights** in the editor's top bar, then open **Page views**.
 
+Each page and API reference also shows its own readers in the editor. The **Readers** button {% icon classes="fas fa-user-friends" /%} in the right sidebar counts how many times people and AI agents and clients read it in the last 30 days. Click it to see each day, how that compares with the 30 days before, and where it ranks among the pages read in its version. On an API reference it also lists the most read endpoints.
+
 The [docs digest](project-settings/advanced-settings.md#docs-digest-email) email also sums up your page views.

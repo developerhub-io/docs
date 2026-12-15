@@ -23,10 +23,10 @@ Feedback prompt, after the reader answers
 
 ## Where can I find the received Feedback?
 
-Feedback can be observed on two levels: Page and project. When a page is liked or disliked, you can view the average sentiment of the page on the right sidebar. You can also see the sentiment log over time, as well as the messages that you received for that page. Once you have dealt with a message, click **Resolve**.
+Feedback can be observed on two levels: page and project. The **Feedback** button {% icon classes="fas fa-thumbs-up" /%} in the editor's right sidebar shows the share of the page's ratings in the last 90 days that were likes. Click it to see those ratings week by week, and the messages readers left for the page. Once you have dealt with a message, click **Resolve**.
 
 {% image url="../../assets/page-feedback-sidebar.png" %}
-A page's own feedback: its rating, sentiment over time, and the messages readers left
+A page's own feedback: the share of ratings that were likes, each week's ratings, and the messages readers left
 {% /image %}
 
 Also, the **Feedback** tab of [Insights](collaboration/dashboard.md) shows the sentiment for the project over time, the written feedback page by page, and the most liked and most disliked pages. You can use this information to apply the good documentation style applied in most liked pages into the most disliked pages, and analyse the messages to learn how to make the pages better.

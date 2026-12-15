@@ -336,19 +336,13 @@ The six metrics provide a comprehensive view of text complexity. Their combined 
 
 ## Viewing Readability Metrics
 
-Readability metrics are available from the right sidebar.
+The **Readability** button {% icon classes="fas fa-tachometer-alt" /%} in the editor's right sidebar shows the page's average reading level. It turns amber at 9 and above, a level that is hard to read even for technical docs. Click it to open the Readability panel with every metric.
 
 {% image url="../../assets/c570b3c1685d5453421c66ba9a82caed0c927686.png" %}
 The Readability panel
 {% /image %}
 
-The average reading level is calculated by averaging all the metrics and its score determines the colour of the readability metrics icon.
-
-Three colours are used to identify the difficulty of reading the page:
-
-- Green: Easy.
-- Orange: Moderate.
-- Red: Advanced.
+The average reading level is the average of the metrics' grade levels, worked out from the page's prose; code blocks and tables are left out. The panel rates it as Easy, Moderate or Advanced.
 
 ## Bias in Readability Metrics
 
