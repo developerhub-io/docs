@@ -2,7 +2,7 @@
 type: page
 title: Search
 listed: true
-description: 'How search works in your docs: standard search and AI Assistant, page keywords, search scope, advanced operators, URL and API search.'
+description: How search works in your docs: standard search and AI Assistant, page keywords, search scope, advanced operators, URL and API search.
 index_title: Search
 hidden: false
 keywords: 

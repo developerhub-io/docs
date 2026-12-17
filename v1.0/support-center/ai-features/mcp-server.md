@@ -2,7 +2,7 @@
 type: page
 title: MCP Servers
 listed: true
-description: 'DeveloperHub has two MCP servers: one lets your team edit docs from an AI client, the other lets readers'' AI agents read your docs.'
+description: DeveloperHub has two MCP servers: one lets your team edit docs from an AI client, the other lets readers' AI agents read your docs.
 index_title: MCP Servers
 hidden: false
 keywords: 

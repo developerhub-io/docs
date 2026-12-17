@@ -2,7 +2,7 @@
 type: page
 title: Documentation Settings
 listed: true
-description: 'Settings for each documentation section: its description, collapsible index and categories, last updated dates, and copying it to a version.'
+description: Settings for each documentation section: its description, collapsible index and categories, last updated dates, and copying it to a version.
 index_title: Documentation Settings
 hidden: false
 keywords: 
