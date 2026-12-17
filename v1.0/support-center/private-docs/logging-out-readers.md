@@ -2,7 +2,7 @@
 type: page
 title: Logging Out Readers
 listed: true
-description: 
+description: Add a logout button for readers of private docs by calling the window logout function from Custom HEAD Tags.
 index_title: Logging Out Readers
 hidden: false
 keywords: 

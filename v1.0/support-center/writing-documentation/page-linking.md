@@ -2,7 +2,7 @@
 type: page
 title: Page Linking
 listed: true
-description: 
+description: Link to pages and API references so links follow pages that move or are renamed, find broken links and backlinks, and use permalinks.
 index_title: Page Linking
 hidden: false
 keywords: 

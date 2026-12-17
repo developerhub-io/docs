@@ -2,7 +2,7 @@
 type: page
 title: AI Assistant
 listed: true
-description: 
+description: AI Assistant answers readers' questions about your docs and API endpoints in conversation, with sources. How to turn it on and its limits.
 index_title: AI Assistant
 hidden: false
 keywords: 

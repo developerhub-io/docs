@@ -2,7 +2,7 @@
 type: page
 title: 2022 Updates
 listed: true
-description: 
+description: Every DeveloperHub product update released in 2022, listed by date.
 index_title: 2022 Updates
 hidden: false
 keywords: 

@@ -2,7 +2,7 @@
 type: page
 title: GraphQL
 listed: true
-description: 
+description: Embed a GraphiQL playground in a page by pasting its embed code into an HTML block.
 index_title: GraphQL
 hidden: false
 keywords: 

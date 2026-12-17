@@ -2,7 +2,7 @@
 type: page
 title: Configure DNS
 listed: true
-description: 
+description: Add the CNAME record that makes your custom domain serve your DeveloperHub docs, and where to get help with your DNS.
 index_title: Configure DNS
 hidden: false
 keywords: 

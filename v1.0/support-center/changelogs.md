@@ -2,7 +2,7 @@
 type: page
 title: Changelogs
 listed: true
-description: 
+description: Create a changelog outside your versions, add it to the navigation, publish posts from the API or a synced repository and offer an RSS feed.
 index_title: Changelogs
 hidden: false
 keywords: 

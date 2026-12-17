@@ -2,7 +2,7 @@
 type: page
 title: AI Commit Messages
 listed: true
-description: 
+description: AI Commit Messages annotate each change in a page's history with a summary of what changed. How to turn them on and what data is sent.
 index_title: AI Commit Messages
 hidden: false
 keywords: 

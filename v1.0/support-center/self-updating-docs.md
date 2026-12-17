@@ -2,7 +2,7 @@
 type: page
 title: Self-Updating Docs
 listed: true
-description: 
+description: Attach your code repository so AI Agent checks your docs against your code and drafts the changes each pull request implies.
 index_title: Self-Updating Docs
 hidden: false
 keywords: 

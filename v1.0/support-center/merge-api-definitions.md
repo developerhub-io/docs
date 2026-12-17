@@ -2,7 +2,7 @@
 type: page
 title: Merge API Definitions
 listed: true
-description: 
+description: Combine several API definitions into one draft API reference, override parts of it, and see the merge order and precedence.
 index_title: Merge API Definitions
 hidden: false
 keywords: 

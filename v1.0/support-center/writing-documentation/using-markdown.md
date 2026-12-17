@@ -2,7 +2,7 @@
 type: page
 title: Using Markdown
 listed: true
-description: 
+description: Type Markdown in the editor and it is formatted as you write. The syntax supported, pasting Markdown and turning live rendering off.
 index_title: Using Markdown
 hidden: false
 keywords: 

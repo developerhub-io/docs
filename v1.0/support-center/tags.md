@@ -2,7 +2,7 @@
 type: page
 title: Tags
 listed: true
-description: 
+description: Tag pages to list related pages at the bottom of each page and let readers filter search results by tag, and manage your project's tags.
 index_title: Tags
 hidden: false
 keywords: 

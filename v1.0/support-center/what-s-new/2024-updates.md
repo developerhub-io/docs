@@ -2,7 +2,7 @@
 type: page
 title: 2024 Updates
 listed: true
-description: 
+description: Every DeveloperHub product update released in 2024, listed by date.
 index_title: 2024 Updates
 hidden: false
 keywords: 

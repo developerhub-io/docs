@@ -2,7 +2,7 @@
 type: page
 title: Supported Browsers
 listed: true
-description: 
+description: The browsers supported for the editor and your published docs, including mobile browsers and the minimum versions.
 index_title: Supported Browsers
 hidden: false
 keywords: 

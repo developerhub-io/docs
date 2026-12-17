@@ -2,7 +2,7 @@
 type: page
 title: Latex
 listed: true
-description: 
+description: Render LaTeX equations in your pages with LaTeX.js or KaTeX, with a working example of each.
 index_title: Latex
 hidden: false
 keywords: 

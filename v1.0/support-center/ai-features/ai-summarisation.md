@@ -2,7 +2,7 @@
 type: page
 title: AI SEO Helper
 listed: true
-description: Discover how to use AI summarization to generate META descriptions for your pages. Our beta feature simplifies tasks using OpenAI, with the option to modify descriptions as needed.
+description: Generate a page's meta description with AI from Page Info, edit it before you save, and see what page content is sent to the LLM.
 index_title: AI SEO Helper
 hidden: false
 keywords: 

@@ -2,7 +2,7 @@
 type: page
 title: Editor MCP Server
 listed: true
-description: 
+description: Connect Claude, ChatGPT, Cursor or another AI client to the Editor MCP server to find, write and publish your pages and API references.
 index_title: Editor MCP Server
 hidden: false
 keywords: 

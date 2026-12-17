@@ -2,7 +2,7 @@
 type: page
 title: Documentation Footer
 listed: true
-description: 
+description: Add a footer, such as a support or copyright message, below the content of every documentation page, or remove it again.
 index_title: Documentation Footer
 hidden: false
 keywords: 

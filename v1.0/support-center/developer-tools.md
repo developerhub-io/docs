@@ -2,7 +2,7 @@
 type: page
 title: Developer Tools
 listed: true
-description: 
+description: Reference for the URL query parameters, JavaScript functions, events and global objects that change or read your docs in the browser.
 index_title: Developer Tools
 hidden: false
 keywords: 

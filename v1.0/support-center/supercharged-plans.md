@@ -2,7 +2,7 @@
 type: page
 title: Managing Plan
 listed: true
-description: 
+description: Upgrade to a paid plan, check and top up AI credits, change or cancel your plan, update payment details and view invoices.
 index_title: Managing Plan
 hidden: false
 keywords: account billing

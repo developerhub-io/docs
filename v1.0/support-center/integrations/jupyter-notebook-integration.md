@@ -2,7 +2,7 @@
 type: page
 title: Jupyter Notebook
 listed: true
-description: 
+description: Embed a Jupyter Notebook in a page with an HTML block, or with a GitHub Code block when the notebook is on GitHub.
 index_title: Jupyter Notebook
 hidden: false
 keywords: 

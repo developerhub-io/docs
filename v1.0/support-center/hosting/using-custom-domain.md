@@ -2,7 +2,7 @@
 type: page
 title: Using Custom Domain
 listed: true
-description: 
+description: Serve your docs from a custom domain under your own website, always over HTTPS, and verify the site for Google Search Console.
 index_title: Using Custom Domain
 hidden: false
 keywords: 

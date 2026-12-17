@@ -2,7 +2,7 @@
 type: page
 title: Server Headers
 listed: true
-description: 
+description: Add server headers, such as security headers and a Content Security Policy, to the responses your docs site sends.
 index_title: Server Headers
 hidden: false
 keywords: 

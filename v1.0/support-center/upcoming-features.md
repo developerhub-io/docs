@@ -2,7 +2,7 @@
 type: page
 title: Upcoming Features
 listed: true
-description: 
+description: Features DeveloperHub has started building but needs customer input to finish, and how to request a feature.
 index_title: Upcoming Features
 hidden: false
 keywords: 

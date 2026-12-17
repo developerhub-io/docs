@@ -2,7 +2,7 @@
 type: page
 title: Keyboard Shortcuts
 listed: true
-description: 
+description: Keyboard shortcuts for formatting text and getting around the editor, and what to do if you use an international keyboard.
 index_title: Keyboard Shortcuts
 hidden: false
 keywords: hotkey

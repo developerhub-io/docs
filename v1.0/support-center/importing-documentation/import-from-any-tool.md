@@ -2,7 +2,7 @@
 type: page
 title: Import from Any Tool with AI
 listed: true
-description: Move your docs to DeveloperHub from Docusaurus, MkDocs, Sphinx, GitBook, or any other tool with the migrate-docs Agent Skill and your AI coding agent.
+description: Move your docs from Docusaurus, MkDocs, Sphinx, GitBook or another tool with your AI coding agent and the migrate-docs Agent Skill.
 index_title: Import from Any Tool with AI
 hidden: false
 keywords: migrate,migration,docusaurus,mkdocs,sphinx,gitbook,vitepress,agent skill

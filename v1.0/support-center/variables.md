@@ -2,7 +2,7 @@
 type: page
 title: Variables
 listed: true
-description: 
+description: Define project variables to change repeated text in one place and personalise docs, and use them in pages, API references and scripts.
 index_title: Variables
 hidden: false
 keywords: 

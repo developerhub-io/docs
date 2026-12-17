@@ -2,7 +2,7 @@
 type: page
 title: Managing API References
 listed: true
-description: 
+description: Create, delete and reorder the API references in a version, and open each one's settings.
 index_title: Managing API References
 hidden: false
 keywords: 

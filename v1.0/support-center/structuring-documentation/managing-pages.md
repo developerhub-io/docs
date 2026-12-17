@@ -2,7 +2,7 @@
 type: page
 title: Managing Pages
 listed: true
-description: 
+description: Add pages and subpages, reorder, move, duplicate, delete and restore them, and change a page's slug or index title.
 index_title: Managing Pages
 hidden: false
 keywords: 

@@ -2,7 +2,7 @@
 type: page
 title: Structuring Documentation
 listed: true
-description: 
+description: The elements of a documentation index, from pages and categories to labels, links and separators, and how to select and reorder them.
 index_title: Structuring Documentation
 hidden: false
 keywords: 

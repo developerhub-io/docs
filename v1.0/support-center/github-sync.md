@@ -2,7 +2,7 @@
 type: page
 title: GitHub Sync
 listed: true
-description: 
+description: Set up two-way sync between your docs and a GitHub repository, with its layout, pull request checks, a draft branch and edits from readers.
 index_title: GitHub Sync
 hidden: false
 keywords: 

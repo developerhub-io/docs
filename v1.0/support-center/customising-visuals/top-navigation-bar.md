@@ -2,7 +2,7 @@
 type: page
 title: Top Navigation Bar
 listed: true
-description: 
+description: 'Customise the top navigation bar of your docs: its links and home button, colours, stickiness, navigation groups and their icons.'
 index_title: Top Navigation Bar
 hidden: false
 keywords: 

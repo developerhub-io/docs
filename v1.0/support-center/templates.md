@@ -2,7 +2,7 @@
 type: page
 title: Templates
 listed: true
-description: 
+description: Turn an existing page into a template so new pages start with the same format and structure, and share or delete templates.
 index_title: Templates
 hidden: false
 keywords: 

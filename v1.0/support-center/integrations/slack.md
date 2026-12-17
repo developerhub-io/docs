@@ -2,7 +2,7 @@
 type: page
 title: Slack
 listed: true
-description: 
+description: Get notifications about your docs in Slack, and search your docs from Slack with the /developerhub command.
 index_title: Slack
 hidden: false
 keywords: 

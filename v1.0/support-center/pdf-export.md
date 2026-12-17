@@ -2,7 +2,7 @@
 type: page
 title: PDF Export
 listed: true
-description: 
+description: Export a version, or the sections of it you choose, as a PDF for offline readers, share a PDF permalink and customise how the PDF looks.
 index_title: PDF Export
 hidden: false
 keywords: 

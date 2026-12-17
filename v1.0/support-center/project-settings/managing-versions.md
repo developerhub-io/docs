@@ -2,7 +2,7 @@
 type: page
 title: Managing Versions
 listed: true
-description: 
+description: Create, clone, publish, lock and delete versions, copy pages between them, move readers to a new version and hide the version picker.
 index_title: Managing Versions
 hidden: false
 keywords: 

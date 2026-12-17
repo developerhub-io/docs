@@ -2,7 +2,7 @@
 type: page
 title: Insights
 listed: true
-description: 
+description: Insights shows what needs attention in your docs, from broken links to unresolved feedback, with tabs for page views, search and changes.
 index_title: Insights
 hidden: false
 keywords: dashboard, insights, overview, analytics

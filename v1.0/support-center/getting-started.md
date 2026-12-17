@@ -2,7 +2,7 @@
 type: page
 title: Getting Started
 listed: true
-description: 
+description: What DeveloperHub is, an agentic documentation platform for user guides and API references, and why writers and developers use it.
 index_title: Getting Started
 hidden: false
 keywords: 

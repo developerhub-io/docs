@@ -2,7 +2,7 @@
 type: page
 title: Tables
 listed: true
-description: 
+description: Add tables with a header row, pin the header, search a column, reorder rows and columns, resize columns and copy and paste cells.
 index_title: Tables
 hidden: false
 keywords: 

@@ -2,7 +2,7 @@
 type: page
 title: API Playground
 listed: true
-description: 
+description: Let readers send real requests from your API reference with the API Playground, including authentication, OAuth 2.0 and custom interceptors.
 index_title: API Playground
 hidden: false
 keywords: 

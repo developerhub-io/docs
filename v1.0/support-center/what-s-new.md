@@ -2,7 +2,7 @@
 type: page
 title: What's New (2025)
 listed: false
-description: 
+description: DeveloperHub's product updates from 2025, a list no longer updated now that the changelog has moved to Product Updates.
 index_title: What's New (2025)
 hidden: false
 keywords: release notes

@@ -2,7 +2,7 @@
 type: page
 title: Accordions
 listed: true
-description: 
+description: Group content into collapsible titled sections that readers expand as needed, for FAQs, optional details and long reference material.
 index_title: Accordions
 hidden: false
 keywords: 

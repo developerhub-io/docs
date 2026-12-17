@@ -2,7 +2,7 @@
 type: page
 title: Importing References
 listed: true
-description: 
+description: Upload an OpenAPI 2 or 3 file in JSON or YAML to add or replace an API reference, with best practices and what to do if validation fails.
 index_title: Importing References
 hidden: false
 keywords: 

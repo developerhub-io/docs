@@ -2,7 +2,7 @@
 type: page
 title: Unlisting
 listed: false
-description: 
+description: Why a page is unlisted, so readers cannot see or reach it, and how to unlist a page or list it again.
 index_title: Unlisting
 hidden: false
 keywords: 

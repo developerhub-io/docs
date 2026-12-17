@@ -2,7 +2,7 @@
 type: page
 title: AI Tools Button
 listed: true
-description: 
+description: The AI Tools button beside a page title copies the page as Markdown, opens it in ChatGPT or Claude, or connects an AI tool to your docs.
 index_title: AI Tools Button
 hidden: false
 keywords: 

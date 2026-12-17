@@ -2,7 +2,7 @@
 type: page
 title: Conditional Content
 listed: true
-description: 
+description: Decide which readers see a page or block with audiences, checked against variables from a signed JWT, reader SSO or named audiences.
 index_title: Conditional Content
 hidden: false
 keywords: 

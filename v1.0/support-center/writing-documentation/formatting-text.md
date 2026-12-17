@@ -2,7 +2,7 @@
 type: page
 title: Formatting Text
 listed: true
-description: 
+description: Format text with the toolbar, Markdown or keyboard shortcuts, and set where an ordered list starts numbering.
 index_title: Formatting Text
 hidden: false
 keywords: 

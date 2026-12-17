@@ -2,7 +2,7 @@
 type: page
 title: Page Views
 listed: true
-description: 
+description: See who reads your published docs and which pages, from people in a browser to AI tools and MCP clients, and where to find page views.
 index_title: Page Views
 hidden: false
 keywords: page views, analytics, AI traffic, AI crawlers, bots, visitors

@@ -2,7 +2,7 @@
 type: page
 title: Feedback
 listed: true
-description: 
+description: Collect ratings and written feedback from readers on every page, get notified, filter spam, redact personal data and review it in Insights.
 index_title: Feedback
 hidden: false
 keywords: 

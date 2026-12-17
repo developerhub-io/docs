@@ -2,7 +2,7 @@
 type: page
 title: Reader MCP Server
 listed: true
-description: 
+description: Readers connect their own AI agent to your docs at /mcp to search them, find their way around and read any page or API endpoint as Markdown.
 index_title: Reader MCP Server
 hidden: false
 keywords: 

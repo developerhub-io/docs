@@ -2,7 +2,7 @@
 type: page
 title: Glossary
 listed: true
-description: 
+description: Define terms in a glossary so they are underlined in your pages and readers can hover over them to read the definition.
 index_title: Glossary
 hidden: false
 keywords: 

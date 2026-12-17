@@ -2,7 +2,7 @@
 type: page
 title: 2018 Updates
 listed: true
-description: 
+description: Every DeveloperHub product update released in 2018, listed by date.
 index_title: 2018 Updates
 hidden: false
 keywords: 

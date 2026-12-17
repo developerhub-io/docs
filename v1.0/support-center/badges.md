@@ -2,7 +2,7 @@
 type: page
 title: Badges
 listed: true
-description: 
+description: Add inline badges to label text in your pages, with examples of each type and how to give a custom badge any colour with Custom CSS.
 index_title: Badges
 hidden: false
 keywords: 

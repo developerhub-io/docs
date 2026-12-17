@@ -2,7 +2,7 @@
 type: page
 title: Project Settings
 listed: true
-description: Learn how to access and change project settings including project details, hosting, security, and more. Also, find out how to change the title and website link, set privacy policy consent, and enable automatic saving.
+description: Open Project Settings to change hosting, customisation, security, team and plan, or the project title, website link and privacy consent.
 index_title: Project Settings
 hidden: false
 keywords: 

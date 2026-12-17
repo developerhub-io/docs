@@ -2,7 +2,7 @@
 type: page
 title: Previewing in Your Editor
 listed: true
-description: 
+description: Install the DeveloperHub Preview extension for VS Code or JetBrains IDEs to see a synced page as readers will while you edit the file.
 index_title: Previewing in Your Editor
 hidden: false
 keywords: vs code,visual studio code,vscode,jetbrains,intellij,phpstorm,webstorm,extension,plugin,live preview,markdoc preview

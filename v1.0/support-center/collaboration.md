@@ -2,7 +2,7 @@
 type: page
 title: Collaboration
 listed: true
-description: Learn how to collaborate efficiently with your teammates. Discover the different user roles and their permissions. Invite and remove teammates easily, and even transfer project ownership if needed.
+description: Invite teammates to a project, give them roles with different permissions, remove them, and transfer project ownership to someone else.
 index_title: Collaboration
 hidden: false
 keywords: 

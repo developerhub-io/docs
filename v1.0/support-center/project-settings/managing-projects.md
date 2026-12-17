@@ -2,7 +2,7 @@
 type: page
 title: Managing Projects
 listed: true
-description: 
+description: Create another project, copying settings from the current one if you like, switch between projects, favourite them and delete one.
 index_title: Managing Projects
 hidden: false
 keywords: 

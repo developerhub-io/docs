@@ -2,7 +2,7 @@
 type: page
 title: Contact Us
 listed: true
-description: 
+description: How to reach the DeveloperHub team for help and support, by live chat or by email.
 index_title: Contact Us
 hidden: false
 keywords: 

@@ -2,7 +2,7 @@
 type: page
 title: Project Structure
 listed: true
-description: Get the most flexibility with DeveloperHub projects. Understand how projects are structured with landing pages, versions, documentation, and references. Customize branding, look, and team. Learn the best practices for versioning and organizing your docs effectively.
+description: How a project is organised into a landing page, versions, documentation sections and API references, with example setups and best practices.
 index_title: Project Structure
 hidden: false
 keywords: 

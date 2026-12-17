@@ -2,7 +2,7 @@
 type: page
 title: Previewing Documentation
 listed: true
-description: 
+description: How a URL decides which project, version and section load, and how to show pages print-optimised, in embed mode or framed in your site.
 index_title: Previewing Documentation
 hidden: false
 keywords: 

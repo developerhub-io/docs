@@ -2,7 +2,7 @@
 type: page
 title: Comments
 listed: true
-description: 
+description: Comment on pages and API references, tag teammates, resolve threads and choose how you are notified of new comments.
 index_title: Comments
 hidden: false
 keywords: 

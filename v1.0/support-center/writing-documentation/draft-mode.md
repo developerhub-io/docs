@@ -2,7 +2,7 @@
 type: page
 title: Draft Mode
 listed: true
-description: 
+description: Save page changes as a draft and publish them when they are ready, follow a page's life cycle and see every draft in a version.
 index_title: Draft Mode
 hidden: false
 keywords: 

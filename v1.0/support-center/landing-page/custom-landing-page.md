@@ -2,7 +2,7 @@
 type: page
 title: Custom Landing Page
 listed: true
-description: 
+description: Build a main or custom landing page from your own HTML, CSS and JavaScript, link it to your content and hide the top navigation bar.
 index_title: Custom Landing Page
 hidden: false
 keywords: 

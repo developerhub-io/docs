@@ -2,7 +2,7 @@
 type: page
 title: Inline Images
 listed: true
-description: 
+description: Add images inline inside tables, callouts or text, and choose whether each one fits the width or can be resized.
 index_title: Inline Images
 hidden: false
 keywords: 

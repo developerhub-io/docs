@@ -2,7 +2,7 @@
 type: page
 title: AI Features
 listed: true
-description: 
+description: DeveloperHub's AI features and where admins turn them on or off, how AI credits are spent and topped up, and how your data is handled.
 index_title: AI Features
 hidden: false
 keywords: 

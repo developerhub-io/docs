@@ -2,7 +2,7 @@
 type: page
 title: FAQ
 listed: true
-description: 
+description: 'Answers to two API reference questions: why a request or response body shows empty despite its schema, and how to reorder operations.'
 index_title: FAQ
 hidden: false
 keywords: 

@@ -2,7 +2,7 @@
 type: page
 title: Code Blocks
 listed: true
-description: 
+description: Show syntax-highlighted code in a code block or in code tabs, with titles, line numbers, highlighted lines, line wrapping and collapsing.
 index_title: Code Blocks
 hidden: false
 keywords: 

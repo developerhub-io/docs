@@ -2,7 +2,7 @@
 type: page
 title: Integrations
 listed: true
-description: 
+description: The integrations that connect your docs to Google Analytics, Intercom, Slack, Zendesk and Localize, and how to add your own.
 index_title: Integrations
 hidden: false
 keywords: 

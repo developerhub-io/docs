@@ -2,7 +2,7 @@
 type: page
 title: GitHub Code
 listed: true
-description: 
+description: Embed a file, or selected lines of it, from a GitHub repository in a page, so the code in your docs stays in step with the repository.
 index_title: GitHub Code
 hidden: false
 keywords: 

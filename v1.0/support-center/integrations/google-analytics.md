@@ -2,7 +2,7 @@
 type: page
 title: Google Analytics
 listed: true
-description: 
+description: Track page views of your docs in Google Analytics by adding a Google Analytics 4 or Universal Analytics ID.
 index_title: Google Analytics
 hidden: false
 keywords: 

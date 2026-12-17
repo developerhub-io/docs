@@ -2,7 +2,7 @@
 type: page
 title: Theme
 listed: true
-description: 
+description: Set your docs to a light or dark theme or to follow each reader's system, open docs in a given theme, and show readers a theme toggle.
 index_title: Theme
 hidden: false
 keywords: 

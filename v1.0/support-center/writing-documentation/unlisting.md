@@ -2,7 +2,7 @@
 type: page
 title: Publishing States
 listed: true
-description: 
+description: Why a page is unpublished and out of readers' reach, how the editor marks it, and how to unpublish a page.
 index_title: Publishing States
 hidden: false
 keywords: 

@@ -2,7 +2,7 @@
 type: page
 title: Callouts
 listed: true
-description: 
+description: Add callouts that stand out from body text to tell readers something important, with each callout type, its colour and its fields.
 index_title: Callouts
 hidden: false
 keywords: 

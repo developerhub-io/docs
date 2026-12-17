@@ -2,7 +2,7 @@
 type: page
 title: Keyboard Keys
 listed: true
-description: 
+description: Show keyboard keys, such as Ctrl or Enter, as key caps in your pages, with examples.
 index_title: Keyboard Keys
 hidden: false
 keywords: 

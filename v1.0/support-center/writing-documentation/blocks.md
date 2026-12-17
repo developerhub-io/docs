@@ -2,7 +2,7 @@
 type: page
 title: Blocks
 listed: true
-description: 
+description: Press / anywhere in a page to add a block, with the full list of blocks and inline blocks, emojis and adding empty lines around blocks.
 index_title: Blocks
 hidden: false
 keywords: 

@@ -2,7 +2,7 @@
 type: page
 title: Publishing Documentation
 listed: false
-description: 
+description: Publish a version to put its documentation online, check it for broken links before you do, and unpublish it.
 index_title: Publishing Documentation
 hidden: false
 keywords: 

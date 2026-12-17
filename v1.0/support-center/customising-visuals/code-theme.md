@@ -2,7 +2,7 @@
 type: page
 title: Code Theme
 listed: true
-description: 
+description: Choose a light or dark theme for the code blocks in your docs, or style code highlighting further with Custom CSS.
 index_title: Code Theme
 hidden: false
 keywords: 

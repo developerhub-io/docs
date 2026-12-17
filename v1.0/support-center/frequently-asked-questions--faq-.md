@@ -2,7 +2,7 @@
 type: page
 title: Frequently Asked Questions (FAQ)
 listed: true
-description: 
+description: Short answers about DeveloperHub, from custom domains, private docs and drafts to search engines, Git sync, GraphQL and AsyncAPI.
 index_title: Frequently Asked Questions (FAQ)
 hidden: false
 keywords: 

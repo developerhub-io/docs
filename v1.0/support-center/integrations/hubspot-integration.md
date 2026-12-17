@@ -2,7 +2,7 @@
 type: page
 title: Hubspot
 listed: true
-description: 
+description: Add HubSpot Analytics tracking to your docs with Custom HEAD Tags.
 index_title: Hubspot
 hidden: false
 keywords: 

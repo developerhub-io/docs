@@ -2,7 +2,7 @@
 type: page
 title: External Sources
 listed: true
-description: 
+description: Import Markdown, ReadMe, HTML, Word or Confluence content, with how to structure the files and what each import supports.
 index_title: External Sources
 hidden: false
 keywords: 

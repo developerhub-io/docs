@@ -2,7 +2,7 @@
 type: page
 title: Managing Documentation
 listed: true
-description: 
+description: Create, publish, reorder and delete documentation sections, change their settings and export one as a PDF.
 index_title: Managing Documentation
 hidden: false
 keywords: 

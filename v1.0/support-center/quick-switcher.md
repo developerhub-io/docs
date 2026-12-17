@@ -2,7 +2,7 @@
 type: page
 title: Quick Switcher
 listed: true
-description: 
+description: Jump to any page, API reference, changelog or setting by its name with the Quick Switcher in the editor.
 index_title: Quick Switcher
 hidden: false
 keywords: 

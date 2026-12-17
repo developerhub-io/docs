@@ -2,7 +2,7 @@
 type: page
 title: Popular Customisations
 listed: true
-description: Learn how to customize your docs using Custom CSS. Hide version selector, section selector, make top navigation sticky, decrease font size, move index, set theme and more.
+description: Ready-made Custom CSS and HEAD tag snippets for common changes, such as hiding the version picker or making the top navigation sticky.
 index_title: Popular Customisations
 hidden: false
 keywords: 

@@ -2,7 +2,7 @@
 type: page
 title: Reader Single-Sign On (SSO)
 listed: true
-description: 
+description: Let readers sign in to your private docs through SAML 2.0 single sign-on with Google, Okta, OneLogin, Azure or ADFS.
 index_title: Reader Single-Sign On (SSO)
 hidden: false
 keywords: 

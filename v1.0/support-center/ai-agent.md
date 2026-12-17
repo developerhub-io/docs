@@ -2,7 +2,7 @@
 type: page
 title: AI Agent
 listed: true
-description: 
+description: Ask AI Agent for a change in a conversation, then review the edits it stages across your pages, API references and changelog posts.
 index_title: AI Agent
 hidden: false
 keywords: 

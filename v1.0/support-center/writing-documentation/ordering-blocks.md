@@ -2,7 +2,7 @@
 type: page
 title: Ordering Blocks
 listed: true
-description: 
+description: Reorder and duplicate blocks in the editor, and copy blocks to another page.
 index_title: Ordering Blocks
 hidden: false
 keywords: 

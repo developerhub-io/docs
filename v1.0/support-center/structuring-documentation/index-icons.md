@@ -2,7 +2,7 @@
 type: page
 title: Index Icons
 listed: true
-description: 
+description: Give any entry in your documentation index a Font Awesome icon or an uploaded image, shown beside it in the navigation sidebar.
 index_title: Index Icons
 hidden: false
 keywords: 

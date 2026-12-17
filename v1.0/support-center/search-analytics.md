@@ -2,7 +2,7 @@
 type: page
 title: Search Analytics
 listed: true
-description: 
+description: See what readers search for in your docs and which searches find nothing, and what to check when analytics are not showing.
 index_title: Search Analytics
 hidden: false
 keywords: 

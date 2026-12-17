@@ -2,7 +2,7 @@
 type: page
 title: POWr Integration
 listed: false
-description: 
+description: A Custom HEAD Tags script that adds a POWr feedback form below the content of every page.
 index_title: POWr Integration
 hidden: false
 keywords: 

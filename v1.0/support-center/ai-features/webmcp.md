@@ -2,7 +2,7 @@
 type: page
 title: WebMCP
 listed: true
-description: 
+description: Each published page offers WebMCP tools so an AI agent in the reader's browser can search your docs, read pages as Markdown and open them.
 index_title: WebMCP
 hidden: false
 keywords: webmcp, mcp, ai agents, browser

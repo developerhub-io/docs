@@ -2,7 +2,7 @@
 type: page
 title: URL Redirects
 listed: true
-description: 
+description: Redirect old URLs after moving from another platform or changing a page slug, with the scope of redirects and examples.
 index_title: URL Redirects
 hidden: false
 keywords: 

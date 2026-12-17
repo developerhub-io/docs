@@ -2,7 +2,7 @@
 type: page
 title: API References
 listed: true
-description: 
+description: Create, upload, merge and edit OpenAPI definitions to publish API references with an API playground, personalisation and example requests.
 index_title: API References
 hidden: false
 keywords: 

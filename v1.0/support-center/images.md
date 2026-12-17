@@ -2,7 +2,7 @@
 type: page
 title: Images
 listed: true
-description: 
+description: Upload or paste images into pages, set their size and caption, and see the image warnings, optimisations and limits.
 index_title: Images
 hidden: false
 keywords: 

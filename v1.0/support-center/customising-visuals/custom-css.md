@@ -2,7 +2,7 @@
 type: page
 title: Custom CSS
 listed: true
-description: Apply project-wide CSS changes and have complete design control using Custom CSS. Learn how to customize CSS, test it, revert changes, and more.
+description: Style your docs with Custom CSS for a project or an organisation, test it in dark theme, switch it off to debug and follow best practices.
 index_title: Custom CSS
 hidden: false
 keywords: 

@@ -2,7 +2,7 @@
 type: page
 title: Videos
 listed: true
-description: 
+description: Embed YouTube, Vimeo or Loom videos, a video URL or one from another platform in a page with the video block.
 index_title: Videos
 hidden: false
 keywords: 

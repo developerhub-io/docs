@@ -2,7 +2,7 @@
 type: page
 title: Page History
 listed: true
-description: 
+description: View each page's edit history, revert to an older version, annotate changes and see what has changed since the page was published.
 index_title: Page History
 hidden: false
 keywords: 

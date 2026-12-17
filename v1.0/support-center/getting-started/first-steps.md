@@ -2,7 +2,7 @@
 type: page
 title: First Steps
 listed: true
-description: 
+description: Create your project, bring the docs you already have, and choose whether to write in the editor, in GitHub or with your own AI agent.
 index_title: First Steps
 hidden: false
 keywords: onboarding, sign up, signup, get started, create a project, new project

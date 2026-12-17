@@ -2,7 +2,7 @@
 type: page
 title: Links
 listed: true
-description: 
+description: Add links to external sites or to other parts of your docs in your documentation index, and edit, delete or reorder them.
 index_title: Links
 hidden: false
 keywords: 

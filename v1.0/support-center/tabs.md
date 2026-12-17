@@ -2,7 +2,7 @@
 type: page
 title: Tabs
 listed: true
-description: 
+description: Organise content for different audiences, goals or platforms into tabs on a page, and what the tab block supports.
 index_title: Tabs
 hidden: false
 keywords: 

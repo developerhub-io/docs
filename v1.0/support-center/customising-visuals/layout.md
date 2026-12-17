@@ -2,7 +2,7 @@
 type: page
 title: Layout
 listed: false
-description: 
+description: Compares the minimal documentation layout, which has no table of contents, with the wide layout recommended for longer pages.
 index_title: Layout
 hidden: true
 keywords: 

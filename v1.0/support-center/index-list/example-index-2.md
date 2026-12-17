@@ -2,7 +2,7 @@
 type: page
 title: Example Index 2
 listed: true
-description: 
+description: A second example child page that appears in the Index List block demonstration.
 index_title: Example Index 2
 hidden: false
 keywords: 

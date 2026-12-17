@@ -2,7 +2,7 @@
 type: page
 title: Hosting
 listed: true
-description: Host your documentation easily with DeveloperHub. Choose between hosting on a subdomain, a custom domain, or under your existing website. Multiple projects? No problem! Learn more about hosting options and how to optimize performance.
+description: Host your docs on a DeveloperHub subdomain, your own custom domain or under your existing website, and serve several projects from one site.
 index_title: Hosting
 hidden: false
 keywords: 

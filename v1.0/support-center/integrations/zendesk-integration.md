@@ -2,7 +2,7 @@
 type: page
 title: Zendesk
 listed: true
-description: 
+description: Search your published docs from a Zendesk ticket with the DeveloperHub Docs app, and add the Zendesk Web Widget to your docs.
 index_title: Zendesk
 hidden: false
 keywords: 

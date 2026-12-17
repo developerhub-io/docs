@@ -2,7 +2,7 @@
 type: page
 title: Private Documentation
 listed: true
-description: 
+description: Make your docs private and let readers in with a shared password, a shared link, magic links, custom login or SSO, compared side by side.
 index_title: Private Documentation
 hidden: false
 keywords: visitor auth, visitor authentication, guest authentication, guest auth

@@ -2,7 +2,7 @@
 type: page
 title: Graphs/Charts
 listed: true
-description: 
+description: Render Mermaid, WebSequenceDiagrams, PlantUML and JSON Crack charts in your pages with an HTML block and Custom HEAD Tags.
 index_title: Graphs/Charts
 hidden: false
 keywords: 

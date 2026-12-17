@@ -2,7 +2,7 @@
 type: page
 title: OpenAPI Extensions
 listed: true
-description: 
+description: 'The OpenAPI extensions DeveloperHub supports in API references: x-tagGroups, x-enum-varnames, x-labels and project variables.'
 index_title: OpenAPI Extensions
 hidden: false
 keywords: 

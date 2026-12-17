@@ -2,7 +2,7 @@
 type: page
 title: Import from Mintlify
 listed: true
-description: 
+description: Import your Mintlify docs from GitHub, with their pages, images, API references and the look of your site, choosing versions and languages.
 index_title: Import from Mintlify
 hidden: false
 keywords: 

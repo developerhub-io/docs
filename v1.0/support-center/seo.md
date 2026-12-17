@@ -2,7 +2,7 @@
 type: page
 title: SEO
 listed: true
-description: 
+description: 'How your docs are built for search engines: titles, meta descriptions, social images, sitemap, indexing settings, the SEO report and fixes.'
 index_title: SEO
 hidden: false
 keywords: 

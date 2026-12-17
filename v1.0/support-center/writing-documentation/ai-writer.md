@@ -2,7 +2,7 @@
 type: page
 title: AI Writing Tools
 listed: true
-description: 
+description: AI Writing Tools help you refine text, improve readability and brainstorm ideas in the editor. How to turn them on and what data is sent.
 index_title: AI Writing Tools
 hidden: false
 keywords: 

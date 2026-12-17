@@ -2,7 +2,7 @@
 type: page
 title: Diff API Revisions
 listed: true
-description: 
+description: Compare an API reference's OpenAPI definition with its previous, latest or published revision, with every change highlighted.
 index_title: Diff API Revisions
 hidden: false
 keywords: 

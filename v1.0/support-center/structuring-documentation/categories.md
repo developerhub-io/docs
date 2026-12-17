@@ -2,7 +2,7 @@
 type: page
 title: Categories
 listed: true
-description: 
+description: Add, rename, delete, collapse and reorder index categories, move them to another documentation section, and add separators and labels.
 index_title: Categories
 hidden: false
 keywords: 

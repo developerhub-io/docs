@@ -2,7 +2,7 @@
 type: page
 title: Custom HEAD Tags
 listed: true
-description: 
+description: Add scripts, styles, links and meta tags to the HEAD of every page with Custom HEAD Tags, react to page events and test or disable them.
 index_title: Custom HEAD Tags
 hidden: false
 keywords: 

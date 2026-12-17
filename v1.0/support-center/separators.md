@@ -2,7 +2,7 @@
 type: page
 title: Separators
 listed: true
-description: 
+description: Add a separator to mark a thematic break between two parts of a page.
 index_title: Separators
 hidden: false
 keywords: 

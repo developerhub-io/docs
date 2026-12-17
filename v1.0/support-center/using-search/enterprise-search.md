@@ -2,7 +2,7 @@
 type: page
 title: Enterprise Search
 listed: true
-description: 
+description: Search several projects in an organisation at once with global search or column search, and see analytics across all of them.
 index_title: Enterprise Search
 hidden: false
 keywords: 

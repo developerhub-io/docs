@@ -2,7 +2,7 @@
 type: page
 title: Import from Zendesk
 listed: true
-description: 
+description: Migrate a Zendesk help centre into a new documentation section, with every published article converted to Markdoc and a preview first.
 index_title: Import from Zendesk
 hidden: false
 keywords: 

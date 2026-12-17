@@ -2,7 +2,7 @@
 type: page
 title: Conditional Blocks
 listed: true
-description: 
+description: Show a block on a page only to certain readers by giving a conditional block a content audience.
 index_title: Conditional Blocks
 hidden: false
 keywords: 

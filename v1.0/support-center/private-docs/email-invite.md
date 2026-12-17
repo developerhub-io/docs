@@ -2,7 +2,7 @@
 type: page
 title: Email Invite (Magic Links)
 listed: true
-description: 
+description: Invite readers to private docs by email with magic links, revoke their access, customise the invite and manage invites through the API.
 index_title: Email Invite (Magic Links)
 hidden: false
 keywords: 

@@ -2,7 +2,7 @@
 type: page
 title: API Reference Settings
 listed: true
-description: 
+description: The display and playground toggles of each API reference, such as allowing downloads, one endpoint per page, tag expansion and headers.
 index_title: API Reference Settings
 hidden: false
 keywords: 

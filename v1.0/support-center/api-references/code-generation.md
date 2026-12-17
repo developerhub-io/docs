@@ -2,7 +2,7 @@
 type: page
 title: Example Requests
 listed: true
-description: 
+description: Every operation in an API reference comes with example request code for readers to copy. The languages and libraries available.
 index_title: Example Requests
 hidden: false
 keywords: 

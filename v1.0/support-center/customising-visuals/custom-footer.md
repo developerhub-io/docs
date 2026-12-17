@@ -2,7 +2,7 @@
 type: page
 title: Custom Footer
 listed: true
-description: 
+description: Add your own HTML footer below your docs to match your website, for a single project or for every project in an organisation.
 index_title: Custom Footer
 hidden: false
 keywords: 

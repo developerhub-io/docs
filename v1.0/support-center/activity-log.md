@@ -2,7 +2,7 @@
 type: page
 title: Activity Log
 listed: true
-description: 
+description: See who created, changed or deleted content, teammates and settings in a project or across an organisation, in the admin-only activity log.
 index_title: Activity Log
 hidden: false
 keywords: 

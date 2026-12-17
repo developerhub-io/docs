@@ -2,7 +2,7 @@
 type: page
 title: Synced Blocks
 listed: true
-description: Discover how to streamline your content management with synced blocks. Learn to create, reuse, edit, and archive these blocks for consistent messaging across pages. Enhance efficiency by ensuring changes reflect everywhere instantly. Perfect for teams looking to save time!
+description: Write content once in a synced block and reuse it on many pages, with per-page variables, editing, archiving and use in a synced repository.
 index_title: Synced Blocks
 hidden: false
 keywords: 

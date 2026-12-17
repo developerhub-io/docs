@@ -2,7 +2,7 @@
 type: page
 title: Code Steps
 listed: true
-description: 
+description: Add a code steps page that explains code one step at a time beside it, shown here with a Custom Login example in Express.
 index_title: Code Steps
 hidden: false
 keywords: code walkthough, recipe

@@ -2,7 +2,7 @@
 type: page
 title: Custom Login
 listed: true
-description: 
+description: Sign readers in to your docs with JSON Web Tokens from your own login, personalise what they see and limit access to one device.
 index_title: Custom Login
 hidden: false
 keywords: 

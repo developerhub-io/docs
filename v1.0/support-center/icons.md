@@ -2,7 +2,7 @@
 type: page
 title: Icons
 listed: true
-description: 
+description: Add Font Awesome 7 icons in the Solid, Regular and Brands styles to your pages, with examples and how to style them.
 index_title: Icons
 hidden: false
 keywords: 

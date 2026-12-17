@@ -2,7 +2,7 @@
 type: page
 title: Referrals
 listed: false
-description: 
+description: Refer a company to DeveloperHub and get extra team members when it subscribes, with the perk's terms and how to redeem it.
 index_title: Referrals
 hidden: false
 keywords: 

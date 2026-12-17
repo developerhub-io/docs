@@ -2,7 +2,7 @@
 type: page
 title: Personalised Docs
 listed: true
-description: 
+description: Personalise your docs with each reader's details, such as their name, API keys or plan, passed in through the URL or a cookie.
 index_title: Personalised Docs
 hidden: false
 keywords: 

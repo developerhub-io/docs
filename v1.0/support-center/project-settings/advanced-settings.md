@@ -2,7 +2,7 @@
 type: page
 title: Advanced Settings
 listed: true
-description: 
+description: Ask before publishing, lock a page while someone edits it, require annotations on save, and choose how often the docs digest email arrives.
 index_title: Advanced Settings
 hidden: false
 keywords: 

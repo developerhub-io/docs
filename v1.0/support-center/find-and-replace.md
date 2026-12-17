@@ -2,7 +2,7 @@
 type: page
 title: Find & Replace
 listed: true
-description: 
+description: Find text across all your pages, drafts included, and replace it in one go, for example when a product or a button is renamed.
 index_title: Find & Replace
 hidden: false
 keywords: search and replace, find text, bulk edit

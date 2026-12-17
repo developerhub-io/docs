@@ -2,7 +2,7 @@
 type: page
 title: Image Library
 listed: true
-description: 
+description: Reuse uploaded images across pages from the Image Library, so that updating or replacing an image there changes it on every page.
 index_title: Image Library
 hidden: false
 keywords: 

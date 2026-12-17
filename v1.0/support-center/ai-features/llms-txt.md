@@ -2,7 +2,7 @@
 type: page
 title: llms.txt
 listed: true
-description: 
+description: Turn on llms.txt to give large language models a plain index of your docs, and serve any page as Markdown by adding .md to its URL.
 index_title: llms.txt
 hidden: false
 keywords: 

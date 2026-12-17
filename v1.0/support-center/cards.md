@@ -2,7 +2,7 @@
 type: page
 title: Cards
 listed: true
-description: 
+description: Highlight main points with cards that link to your content, laid out as a grid of up to three per row or as a full-width list.
 index_title: Cards
 hidden: false
 keywords: 

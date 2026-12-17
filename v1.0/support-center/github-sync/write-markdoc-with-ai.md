@@ -2,7 +2,7 @@
 type: page
 title: Writing Markdoc with AI Agents
 listed: true
-description: 
+description: Install the open-source Markdoc Agent Skill so Claude Code, Cursor, Codex and other AI agents write DeveloperHub's Markdoc correctly.
 index_title: Writing Markdoc with AI Agents
 hidden: false
 keywords: 

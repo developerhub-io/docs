@@ -2,7 +2,7 @@
 type: page
 title: Translation
 listed: true
-description: 
+description: 'Publish your docs in more languages with AI translation: choosing languages, keeping translations current, what is translated and billing.'
 index_title: Translation
 hidden: false
 keywords: translation, translate, AI translation, machine translation, auto-translation, languages, multilingual, localisation, localization, internationalisation, internationalization, i18n, l10n

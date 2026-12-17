@@ -2,7 +2,7 @@
 type: page
 title: Index List
 listed: true
-description: 
+description: Add an index list block that lists and links every child page of the current page, and stays up to date as child pages change.
 index_title: Index List
 hidden: false
 keywords: 

@@ -2,7 +2,7 @@
 type: page
 title: Edit References
 listed: true
-description: 
+description: Edit OpenAPI and Swagger definitions in the API Editor's visual, source and split views, with linting, AI Agent, saving and publishing.
 index_title: Edit References
 hidden: false
 keywords: 

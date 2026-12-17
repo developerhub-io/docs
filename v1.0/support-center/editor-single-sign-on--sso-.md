@@ -2,7 +2,7 @@
 type: page
 title: Editor Single Sign-On (SSO)
 listed: true
-description: 
+description: Set up SAML single sign-on so your team signs in to the editor through Google, Okta or another identity provider, and deprovision users.
 index_title: Editor Single Sign-On (SSO)
 hidden: false
 keywords: 

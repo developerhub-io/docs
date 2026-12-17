@@ -2,7 +2,7 @@
 type: page
 title: Hidden Pages
 listed: true
-description: 
+description: Hide a page from the index, search and search engines while it stays reachable by its URL or a link, and unhide it again.
 index_title: Hidden Pages
 hidden: false
 keywords: 

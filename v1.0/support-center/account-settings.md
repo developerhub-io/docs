@@ -2,7 +2,7 @@
 type: page
 title: Account Settings
 listed: true
-description: 
+description: Change your profile, password, passkeys and email notification preferences in Account Settings, opened from the user menu in the editor.
 index_title: Account Settings
 hidden: false
 keywords: 

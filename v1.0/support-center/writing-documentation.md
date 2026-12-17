@@ -2,7 +2,7 @@
 type: page
 title: Writing Documentation
 listed: true
-description: 
+description: Write and edit pages in an editor that shows them as readers will see them, from the title and content to saving and spell check.
 index_title: Writing Documentation
 hidden: false
 keywords: 

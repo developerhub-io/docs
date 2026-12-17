@@ -2,7 +2,7 @@
 type: page
 title: UI Translation
 listed: true
-description: 
+description: Change or translate the interface text readers see in your docs, by setting the section's locale or overriding text with JavaScript.
 index_title: UI Translation
 hidden: false
 keywords: 

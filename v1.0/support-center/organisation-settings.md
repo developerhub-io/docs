@@ -2,7 +2,7 @@
 type: page
 title: Organisation Settings
 listed: true
-description: Organisation Settings covers what applies across all of your projects: team members, usage statistics, shared customisation and SSO status.
+description: Manage members, statistics, the activity log, shared Custom CSS, HEAD tags and footer, and SSO status for every project in an organisation.
 index_title: Organisation Settings
 hidden: false
 keywords: 

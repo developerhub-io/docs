@@ -2,7 +2,7 @@
 type: page
 title: Markdoc Format
 listed: true
-description: 
+description: 'Reference for the Markdoc syntax of synced pages: frontmatter, code blocks, images, tables, callouts, tabs, synced blocks and other tags.'
 index_title: Markdoc Format
 hidden: false
 keywords: 

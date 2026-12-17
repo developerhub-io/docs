@@ -2,7 +2,7 @@
 type: page
 title: Intercom
 listed: true
-description: 
+description: Add the Intercom messenger to your docs, put a docs search widget in its home, and change your Intercom region or settings.
 index_title: Intercom
 hidden: false
 keywords: 

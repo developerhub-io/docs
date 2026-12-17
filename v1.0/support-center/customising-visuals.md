@@ -2,7 +2,7 @@
 type: page
 title: Customising Visuals
 listed: true
-description: 
+description: Change your docs' UI, logo, colours and font, remove DeveloperHub branding, and find where to set Custom CSS, the footer and themes.
 index_title: Customising Visuals
 hidden: false
 keywords: white-labelled, white-label, whitelabel, whitelabelling

@@ -2,7 +2,7 @@
 type: page
 title: Readability Metrics
 listed: true
-description: 
+description: The six readability metrics your pages are scored on, from Flesch-Kincaid to SMOG, how to read the results and where to see them.
 index_title: Readability Metrics
 hidden: false
 keywords: 

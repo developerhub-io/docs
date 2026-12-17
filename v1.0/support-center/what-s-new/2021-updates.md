@@ -2,7 +2,7 @@
 type: page
 title: 2021 Updates
 listed: true
-description: 
+description: Every DeveloperHub product update released in 2021, listed by date.
 index_title: 2021 Updates
 hidden: false
 keywords: 

@@ -2,7 +2,7 @@
 type: page
 title: HTML Block
 listed: true
-description: 
+description: Embed any HTML in a page with the HTML block, from resizable iFrames and buttons to column layouts, GitHub gists, PDFs, diagrams and maps.
 index_title: HTML Block
 hidden: false
 keywords: 

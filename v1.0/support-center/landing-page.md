@@ -2,7 +2,7 @@
 type: page
 title: Landing Pages
 listed: true
-description: 
+description: Build a main landing page and custom pages with the block-based Landing Page Designer, from blocks and cards to drafts and a 404 page.
 index_title: Landing Pages
 hidden: false
 keywords: 

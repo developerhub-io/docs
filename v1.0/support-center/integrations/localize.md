@@ -2,7 +2,7 @@
 type: page
 title: Localize
 listed: true
-description: 
+description: Translate your docs with Localize by adding its script to Custom HEAD Tags.
 index_title: Localize
 hidden: false
 keywords: 

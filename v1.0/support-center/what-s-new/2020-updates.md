@@ -2,7 +2,7 @@
 type: page
 title: 2020 Updates
 listed: true
-description: 
+description: Every DeveloperHub product update released in 2020, listed by date.
 index_title: 2020 Updates
 hidden: false
 keywords: 

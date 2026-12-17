@@ -2,7 +2,7 @@
 type: page
 title: Exporting Documentation
 listed: true
-description: 
+description: Export a project, version or page as Markdoc or Markdown, export a page to PDF or print it, and download your images.
 index_title: Exporting Documentation
 hidden: false
 keywords: 

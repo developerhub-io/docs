@@ -2,7 +2,7 @@
 type: page
 title: API Key
 listed: true
-description: 
+description: Create a project API key to upload API references and update pages from your CI/CD pipeline.
 index_title: API Key
 hidden: false
 keywords: 

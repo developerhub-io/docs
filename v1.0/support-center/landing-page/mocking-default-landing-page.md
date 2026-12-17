@@ -2,7 +2,7 @@
 type: page
 title: Mocking Default Landing Page
 listed: true
-description: 
+description: An example HTML landing page that rebuilds the generated cards layout by hand, updating the cards with the oncardschanged event.
 index_title: Mocking Default Landing Page
 hidden: false
 keywords: 
