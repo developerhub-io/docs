@@ -33,6 +33,8 @@ If your project has more than one version, each published version has its own `l
 
 Under its title, `llms.txt` has a one-line summary of your docs. It is your [landing page](../landing-page.md#managing-landing-pages)'s description, or, when the landing page is off, the **Description** in your first [documentation section](../project-settings/managing-documentation.md)'s settings.
 
+When the [Reader MCP Server](mcp-server/reader-mcp-server.md) is on, the line after the summary gives its address, so an agent that starts from `llms.txt` can connect to it and search your docs.
+
 {% callout title="Info" %}
 `llms.txt` is updated every 5 minutes
 {% /callout %}

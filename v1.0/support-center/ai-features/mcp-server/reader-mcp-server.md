@@ -51,7 +51,7 @@ The MCP server is available on every plan and does not need AI Assistant. To ena
 
 It will take up to 5 minutes for the change to occur.
 
-The MCP server does not depend on [llms.txt](../llms-txt.md). It reads your pages as Markdown whether **Enable llms.txt** is on or off.
+The MCP server does not depend on [llms.txt](../llms-txt.md). It reads your pages as Markdown whether **Enable llms.txt** is on or off. While both are on, `llms.txt` gives the MCP server's address, so agents that start there find it.
 
 If the [AI Tools button](../ask-llm.md) is on, readers can connect Claude Code, Codex, VS Code, or Cursor to your docs from its **Connect your AI tool** menu item. The button itself needs llms.txt on.
 
