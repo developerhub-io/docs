@@ -1,30 +1,32 @@
 ---
 type: page
-title: AI SEO Helper
+title: AI Meta Descriptions
 listed: true
-description: Generate a page's meta description with AI from Page Info, edit it before you save, and see what page content is sent to the LLM.
-index_title: AI SEO Helper
+description: Have AI write each page's meta description when it is published, how a description you write yourself wins, and what is sent to the LLM.
+index_title: AI Meta Descriptions
 hidden: false
 keywords: 
 tags: ai
 ---
 
-Simplify generating a useful META description of pages using AI. This feature uses OpenAI GPT models.
+With AI meta descriptions on, AI writes each page's [meta description](../seo.md#meta-description) when the page is published. Search engines show it under the page's title, and [llms.txt](llms-txt.md) and the [Reader MCP Server](mcp-server/reader-mcp-server.md) give it to AI agents choosing which page to read. Without them, a page's description is made from its opening text.
 
-## How to use AI SEO Helper?
+## Enabling AI Meta Descriptions
 
-To use an AI generated META description of a page:
+AI meta descriptions come with plans that have AI features, and are on by default in new projects. An admin can turn them on or off:
 
-- Open the page in the editor.
-- Click on {% icon classes="fas fa-info-circle" /%} **Page Info** in the right sidebar.
-- Open the **Settings** tab. Next to **Description**, click **AI Generate**. It will take a few seconds.
-- You may modify the description if needed.
-- Click Save.
+- Open Project Settings → **AI** → **AI Agents \& MCP**, then the **Editor** tab.
+- Under **Writing**, turn **AI meta descriptions** on or off.
+- Click **Save changes** in the top menu.
 
-{% image url="../../../assets/bfa97bef4f5c762e19b5e5dbba04f7bb08018afe.png" %}
-Generating a meta description from the Settings tab
-{% /image %}
+Once they are on, AI writes a description for every published page in the background. After that, it writes a page's description again each time the page is published with a changed title or text. Turning them off puts every page back on the description made from its opening text at once.
+
+AI meta descriptions do not spend [AI credits](../ai-features.md#ai-credits).
+
+## Writing Your Own
+
+A description you write yourself always wins, and AI never changes it. To see the description a page uses, open the page in the editor, click {% icon classes="fas fa-info-circle" /%} **Page Info** in the right sidebar and open the **Settings** tab. **Written by AI** next to **Description** means AI wrote it. See [Meta Description](../seo.md#meta-description) to write your own, or to go back to the one AI writes.
 
 ## What data is sent to the LLM?
 
-When generating META descriptions for a page, a plain text version of the page content is sent to the LLM. If the page is in draft mode, the draft content is sent instead.
+The page's title and the text of its published version are sent to the LLM (OpenAI GPT models). Drafts are not sent.

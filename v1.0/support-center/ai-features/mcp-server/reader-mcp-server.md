@@ -24,9 +24,9 @@ The tools available under the MCP server are:
 - `search`: Searches your docs and returns the most relevant excerpts, each with the page it came from. With [AI Assistant](../../writing-documentation/ai-search.md) on, it takes natural-language questions; otherwise, it searches by keywords.
 - `list_versions`: Lists your published versions with their slugs, and which one is the default.
 - `list_sections`: Lists the documentation sections and API references of a version, with their slugs.
-- `list_pages`: Lists the pages of a documentation section, nested as your sidebar shows them, each with its URL.
+- `list_pages`: Lists the pages of a documentation section, nested as your sidebar shows them, each with its URL and [description](../../seo.md#meta-description).
 - `read_page`: Reads a documentation page as Markdown, by its URL.
-- `list_endpoints`: Lists the endpoints of an API reference (method, path and summary), grouped by tag, each with its URL.
+- `list_endpoints`: Lists the endpoints of an API reference (method, path and summary), grouped by tag, each with its URL and, where your OpenAPI file has one, its description.
 - `read_endpoint`: Reads one endpoint as Markdown, by its URL: its parameters, request body and responses, with the schemas they use.
 
 Every tool works on your default version unless the agent names another. An API reference is read one endpoint at a time, never whole, so an agent lists the endpoints first and then reads the ones it needs.

@@ -2,7 +2,7 @@
 type: page
 title: llms.txt
 listed: true
-description: Turn on llms.txt to give large language models a plain index of your docs, and serve any page as Markdown by adding .md to its URL.
+description: Turn on llms.txt to give large language models an index of your docs with each page's description, and any page as Markdown.
 index_title: llms.txt
 hidden: false
 keywords: 
@@ -53,8 +53,11 @@ A documentation section's URL answers with a list of the pages inside it, so an 
 
 `llms.txt` also lists every endpoint of each API reference, with a link that reads just that endpoint rather than the whole definition, so an assistant can go straight to the one it needs.
 
+Links are followed by a short description, so an assistant can pick the page it needs before reading any. A page's is its [meta description](../seo.md#meta-description): your own, else the one made for it when it was published. An API reference's is its [description](../project-settings/managing-api-references.md#description), and an endpoint's is the description in your OpenAPI file where it says more than the endpoint's summary.
+
 Turning llms.txt off also takes `get_site_overview` away from [WebMCP](webmcp.md), and its `read_page` can no longer read a single API reference endpoint, though it still reads your documentation pages. The [Reader MCP Server](mcp-server/reader-mcp-server.md) does not depend on llms.txt and works the same either way.
 
 ## Limitations of llms.txt support
 
 - We only support `llms.txt` for now. `llms-full.txt` is not supported yet.
+- A translated `llms.txt` lists your pages without their descriptions.

@@ -47,17 +47,24 @@ This section covers the most common questions about how metadata is derived and 
 
 The `<title>` tag is controlled globally using `seo.titleFormats` in [Advanced Settings](project-settings/advanced-settings.md).
 
-By default, it uses the format:
-
-- `%page% - %project%`
+By default, it uses the format `%page% - %project%`.
 
 ### Meta Description
 
-Each page can override its meta description from **Page Info** (right sidebar), under the **Settings** tab.
+A page's meta description is the summary search engines show under its title. %product% also puts it after the page's link in [llms.txt](ai-features/llms-txt.md), and in the page lists the [Reader MCP Server](ai-features/mcp-server/reader-mcp-server.md) gives AI agents.
 
-By default, the meta description is taken from the first paragraph on the page.
+A page without a description of its own gets one each time it is published, made from its opening text: whole sentences up to 160 characters, leaving out headings, code and tables. With [AI meta descriptions](ai-features/ai-summarisation.md) on, AI writes it instead.
 
-You can also generate a description from **Page Info → Settings → AI Generate**. For more details, see [AI SEO Helper](ai-features/ai-summarisation.md).
+To see the description a page uses, open {% icon classes="fas fa-info-circle" /%} **Page Info** in the right sidebar, then the **Settings** tab. The label next to **Description** says where it came from:
+
+- **From the page**: made from the page's opening text.
+- **Written by AI**: written by [AI meta descriptions](ai-features/ai-summarisation.md).
+- **Written by you**: the page's own.
+- **None yet**: one is made the next time the page is published.
+
+To write your own, click **Write your own**. The field starts from the description in use, and your description is saved when you click away. It stays as you wrote it, even when the page changes. To go back to the one made for you, click **Use the one from the page instead** or **Use the AI one instead** under the field.
+
+An [API reference's description](project-settings/managing-api-references.md#description) works the same way, starting from the one in your OpenAPI file.
 
 ### Social Preview Image (Open Graph Image)
 

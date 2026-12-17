@@ -21,7 +21,7 @@ The features are:
 - [AI Assistant](writing-documentation/ai-search.md): Ask questions about the docs in natural language and receive GPT powered answers.
 - [Translation](localisation.md): Publish your docs in other languages, translated by AI each time you publish.
 - [AI Commit Messages](ai-features/ai-commit-messages.md): Automatically annotate page histories.
-- [AI SEO Helper](ai-features/ai-summarisation.md): Summarises pages to write a META description.
+- [AI Meta Descriptions](ai-features/ai-summarisation.md): Writes each page's meta description when it is published.
 - [MCP Servers](ai-features/mcp-server.md): Connect AI applications with your docs, so readers can search and read them and editors can write them.
 - [WebMCP](ai-features/webmcp.md): Let AI agents in your readers' browsers search, read and open your pages.
 - [Feedback Spam Filter](feedback.md#feedback-spam-filter): Filters spam in feedback messages automatically.
@@ -63,7 +63,7 @@ On an enterprise plan, credits are a term of your contract instead. [Contact Us]
 
 The documentation agent, and the pull request checks that run on it, use the model an admin picks for the project under Project Settings → **AI** → **AI Agents \& MCP** → **Editor** → **Agent model**. Each option shows who makes the model and the country it comes from, so you can rule out a model by its origin if you need to, and **Auto** follows our current recommendation.
 
-The [API Editor's AI Agent](edit-references.md#ai-agent) and [Translation](localisation.md) always run on a model we pick for them. Every other AI feature uses OpenAI's GPT models: AI Writing Tools, AI Assistant, AI commit messages, AI SEO Helper and the feedback filters. None of these is affected by the model an admin picks.
+The [API Editor's AI Agent](edit-references.md#ai-agent) and [Translation](localisation.md) always run on a model we pick for them. Every other AI feature uses OpenAI's GPT models: AI Writing Tools, AI Assistant, AI commit messages, AI meta descriptions and the feedback filters. None of these is affected by the model an admin picks.
 
 ## How your data is handled
 
