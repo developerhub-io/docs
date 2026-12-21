@@ -53,7 +53,7 @@ By default, it uses the format `%page% - %project%`.
 
 A page's meta description is the summary search engines show under its title. %product% also puts it after the page's link in [llms.txt](ai-features/llms-txt.md), and in the page lists the [Reader MCP Server](ai-features/mcp-server/reader-mcp-server.md) gives AI agents.
 
-A page without a description of its own gets one each time it is published, made from its opening text: whole sentences up to 160 characters, leaving out headings, code and tables. With [AI meta descriptions](ai-features/ai-summarisation.md) on, AI writes it instead.
+A page without a description of its own gets one each time it is published, made from its opening text: whole sentences up to 160 characters, leaving out headings, code and tables. With [AI meta descriptions](ai-features/ai-summarisation.md) on, AI writes it instead. A [translated](localisation.md) page gets one in its own language, the same way.
 
 To see the description a page uses, open {% icon classes="fas fa-info-circle" /%} **Page Info** in the right sidebar, then the **Settings** tab. The label next to **Description** says where it came from:
 

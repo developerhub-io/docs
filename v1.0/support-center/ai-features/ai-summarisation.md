@@ -19,7 +19,7 @@ AI meta descriptions come with plans that have AI features, and are on by defaul
 - Under **Writing**, turn **AI meta descriptions** on or off.
 - Click **Save changes** in the top menu.
 
-Once they are on, AI writes a description for every published page in the background. After that, it writes a page's description again each time the page is published with a changed title or text. Turning them off puts every page back on the description made from its opening text at once.
+Once they are on, AI writes a description for every published page in the background. After that, it writes a page's description again each time the page is published with a changed title or text. A [translated](../localisation.md) page gets a description written in its own language. Turning them off puts every page back on the description made from its opening text at once.
 
 AI meta descriptions do not spend [AI credits](../ai-features.md#ai-credits).
 
@@ -29,4 +29,4 @@ A description you write yourself always wins, and AI never changes it. To see th
 
 ## What data is sent to the LLM?
 
-The page's title and the text of its published version are sent to the LLM (OpenAI GPT models). Drafts are not sent.
+The page's title and the text of its published version are sent to the LLM (OpenAI GPT models), and so are those of its translations. Drafts are not sent.

@@ -158,4 +158,6 @@ Search results are filtered based on the reader's audience. Readers will only se
 
 [AI Assistant](writing-documentation/ai-search.md) answers the same way. It draws on the documentation the reader is entitled to see, so an identified reader can ask about audience-gated content and find it, while an unidentified reader is answered from the public documentation alone.
 
+Your [sitemap](seo.md) and [llms.txt](ai-features/llms-txt.md) list only what a reader in no audience can open, so a page assigned to an audience, and every page under it, is left out of both.
+
 If you require more of the Conditional Content feature, please do not hesitate to [contact us](contact-us.md).
