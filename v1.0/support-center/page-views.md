@@ -21,7 +21,7 @@ Every view falls into one of five categories:
 - **AI agents and clients**: AI apps such as ChatGPT and Claude answering someone's question, and AI agents and tools such as Claude Code and Codex.
 - **AI crawlers**: crawlers run by AI companies, such as GPTBot and ClaudeBot, collecting pages for AI training and AI search.
 - **Search engines**: Google, Bing and other search engines.
-- **Other bots**: SEO tools, link previews, uptime monitors, scripts and scrapers.
+- **Other bots**: SEO tools, link previews, uptime monitors, scripts and scrapers, including many that use an ordinary browser.
 
 **Readers** shows the first two, the people and AI that needed a page right then. **Bots** shows the other three, and **All** shows everything.
 
@@ -32,6 +32,8 @@ For the range and version you pick, the tab shows:
 - **Per day**: each day's views by category.
 - The AI agents and clients, or AI crawlers, that read your docs the most.
 - **Pages**: your pages, API endpoints and other docs URLs, with their views and who read them. **Export CSV** downloads every page, including those with no views.
+
+On 14 December 2026 we improved how we detect bots. Some bots that were counted as human views now count as bots, so human views may be lower from that day on. A dashed line on the graph marks the day, and the change in the share of AI agents and clients only compares days from then on.
 
 Your team's own visits are counted too. Counting sets no cookie and stores no IP address.
 
