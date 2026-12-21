@@ -73,22 +73,22 @@ document.addEventListener('oncardschanged', function (event) {
     box-shadow: 0 0 6px 3px #0000001e;
 }
 </style>
+
+<style>
+.widgets{transition:right .3s ease-out}
+.widgets .custom-widget{position:absolute;right:50px;bottom:28px;display:flex;align-items:center;gap:9px;height:44px;margin:0;padding:0 16px 0 12px;overflow:visible;border:1px solid #d9dce2;border-radius:22px;background:#fff;box-shadow:0 2px 8px rgba(20,22,26,.08);color:#14161a;font:500 14px/20px "IBM Plex Sans",sans-serif;white-space:nowrap;transition:background-color .1s linear,border-color .1s linear}
+.widgets .custom-widget:hover{border-color:#b9bec8;background:#f1f2f4;color:#14161a;text-decoration:none}
+.widgets .custom-widget:focus-visible{outline:2px solid #3b6cf6;outline-offset:2px}
+.dark-mode .widgets .custom-widget{border-color:#3a3d45;background:#1b1d21;color:#f3f4f6}
+.dark-mode .widgets .custom-widget:hover{border-color:#5a5e69;background:#24262b;color:#f3f4f6}
+.widgets .custom-widget .favicon{position:static;display:block;width:22px;height:22px;min-width:0;padding:0;image-rendering:auto}
+body.assistant-open .widgets{right:462px}
+body.assistant-open:has(.ep-dock) .custom-widget{display:none}
+@media (max-width:1000px){body:has(.ep-dock) .custom-widget{display:none}}
+@media (max-width:768px){body.assistant-open .widgets{display:none}.widgets .custom-widget{gap:12px;width:44px;padding:0 10px;overflow:hidden}}
+</style>
 <script>
-  document.addEventListener('onprojectloaded', function (event) {
-    var widgets = document.querySelector('.widgets');
-    let poweredBy = document.createElement('A');
-    poweredBy.classList.add('custom-widget');
-    poweredBy.classList.add('d-print-none');
-    let poweredByImg = document.createElement('IMG');
-    poweredByImg.classList.add('favicon');
-    poweredByImg.alt = "DeveloperHub Logo";
-    poweredByImg.src = "https://app.developerhub.io/assets/img/favicon.png?v=7";
-    poweredBy.appendChild(poweredByImg);
-    poweredBy.appendChild(document.createTextNode('Made in DeveloperHub'));
-    poweredBy.href = "https://developerhub.io/?utm_campaign=brand_widget";
-    poweredBy.target = "_blank";
-    widgets.appendChild(poweredBy);
-  });
+document.addEventListener('onprojectloaded',function(){var w=document.querySelector('.widgets');if(!w||w.querySelector('.custom-widget'))return;var a=document.createElement('a'),i=document.createElement('img');a.className='custom-widget d-print-none';a.href='https://developerhub.io/?utm_campaign=brand_widget';a.target='_blank';a.rel='noopener';i.className='favicon';i.alt='';i.src='https://app.developerhub.io/assets/img/favicon.png?v=7';a.append(i,'Made in DeveloperHub');w.appendChild(a)});
 </script>
 
  <style>
