@@ -2,7 +2,7 @@
 type: page
 title: Search Analytics
 listed: true
-description: See what readers search for in your docs and which searches find nothing, and what to check when analytics are not showing.
+description: See what readers search for and which searches find nothing, and add a failed term as a keyword to the page readers opened next.
 index_title: Search Analytics
 hidden: false
 keywords: 
@@ -36,7 +36,13 @@ We gather information about how your readers use the [lightning-fast search](usi
 
 Use **Searches** / **Clicks** at the top to switch between search and click metrics, and **1M** / **3M** to view the past month or 3 months.
 
+Search terms that are likely not related to your documentation are not counted as terms with no results, in Insights or the [docs digest](project-settings/advanced-settings.md#docs-digest-email).
+
+## Searches That Found Nothing
+
 Next to the top terms with no results, **Fix with AI Agent** opens the [AI Agent](ai-agent.md) with those terms, ready for you to send, so it can write the content your readers are missing.
+
+Under a term, **Readers then opened** names the page most readers opened after searching again with other words. **Add as keyword** adds the term to that page's [keywords](using-search.md#page-keywords), so searching it finds the page next time. The keyword goes live at once, with no draft to publish, and search picks it up within 15 minutes. Readers sometimes move on to another topic, so check the page fits the term before adding it. **Undo** takes it off again.
 
 ## Where is Search Analytics?
 

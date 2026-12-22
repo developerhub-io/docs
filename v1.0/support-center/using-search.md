@@ -2,7 +2,7 @@
 type: page
 title: Search
 listed: true
-description: How search works in your docs: standard search and AI Assistant, page keywords, search scope, advanced operators, URL and API search.
+description: How docs search works: standard search and how it reads questions, AI Assistant, page keywords, scope, operators, URL and API search.
 index_title: Search
 hidden: false
 keywords: 
@@ -43,6 +43,10 @@ Our lightning-fast search has an average latency of less than 10 milliseconds.
 ### Search Update Frequency
 
 We update the search index every 15 minutes. That means if you add or remove content, it will take up to 15 minutes for the content to show up in search.
+
+### Searching With Questions
+
+Search is tuned for searches written as questions, so a question finds the page about its subject: "how do I hide a page" finds the page on hiding a page first.
 
 ## Page Keywords
 

@@ -37,9 +37,11 @@ The text that is available to be translated is detailed as such:
     all: 'All',
     startTyping: 'Start typing to search...',
     searchTags: 'Search Tags',
+    askAi: 'Ask AI',
     ai: {
       title: 'Search or ask a question',
       pressEnterToAsk: 'Press enter to ask',
+      questionAbout: 'Can you tell me about {words}?',
       aiEnabled: 'AI enabled',
       askingAi: 'Asking AI',
       disclaimer: 'AI answers may be incorrect, incomplete or misleading. Refer to the sources.',
@@ -124,7 +126,7 @@ By using [custom javascript](../custom-javascript.md), you can modify any or all
 ```
 
 {% callout title="Info" %}
-Some translations contain variables such as `search.results` which will be replaced by the number of search results. The question mark indicates where the number will be replaced and must be kept in the translation.
+Some translations contain variables such as `search.results` which will be replaced by the number of search results. The question mark indicates where the number will be replaced and must be kept in the translation. Likewise, `search.ai.questionAbout`, the question the search dialog's **Ask AI** row offers, must keep `{words}` where the reader's search goes.
 
 Other translations such as `consent.text` have plus signs where a URL should be added.
 {% /callout %}

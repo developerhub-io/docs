@@ -2,7 +2,7 @@
 type: page
 title: AI Assistant
 listed: true
-description: AI Assistant answers readers' questions about your docs and API endpoints in conversation, with sources. How to turn it on and its limits.
+description: AI Assistant answers readers' questions about your docs and API endpoints, with sources, from its sidebar or the search dialog.
 index_title: AI Assistant
 hidden: false
 keywords: 
@@ -39,6 +39,12 @@ The assistant provides a conversational interface where readers can:
 - Engage in follow-up conversations to clarify or expand on answers.
 
 The assistant responds with detailed explanations and examples when possible, and provides source references for further reading.
+
+### Ask AI From Search
+
+The search dialog has an **Ask AI** row that turns the reader's search into a question: searching "webhooks" offers "Can you tell me about webhooks?". Choosing the row, or pressing {% key key="⌘" /%}/{% key key="Ctrl" /%} + {% key key="Enter" /%}, asks AI Assistant that question in its sidebar.
+
+When the search is already a question, starting with a word such as how, what or why, or ending in a question mark, the **Ask AI** row comes first and Enter asks it. The search results still show below.
 
 ## Enabling AI Assistant
 
