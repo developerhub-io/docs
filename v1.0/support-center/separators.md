@@ -9,7 +9,7 @@ keywords:
 tags: 
 ---
 
-Separators define a thematic break and are used to separate content on a page.
+Separators define a thematic break and are used to separate content.
 
 ## Separator Example
 
