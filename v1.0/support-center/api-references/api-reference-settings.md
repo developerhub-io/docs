@@ -2,7 +2,7 @@
 type: page
 title: API Reference Settings
 listed: true
-description: The display and playground toggles of each API reference, such as allowing downloads, one endpoint per page, tag expansion and headers.
+description: The display and playground toggles of each API reference, such as downloads, headers in examples, code samples and a collapsible index.
 index_title: API Reference Settings
 hidden: false
 keywords: 
@@ -43,22 +43,6 @@ curl --request GET \
  --url https://api.developerhub.io/api/v1/page?version_id={version_id}&version_slug={version_slug}&documentation_id={documentation_id}&documentation_slug={documentation_slug}&page_slug={page_slug}&format={format} \
  --header "Accept: application/json"
 ```
-
-## One Endpoint Per Page
-
-On by default for a new API Reference. When **One endpoint per page** is on, readers see one endpoint at a time. The API Reference opens on an overview of its title, description, servers and authentication, followed by each tag with its description and links to the endpoints under it. Choosing an endpoint, from either the index or the overview, gives it the page to itself.
-
-Turn it off to stack every endpoint on a single page. An existing API Reference keeps the layout it already has.
-
-While this is on, **Expandable** ([Allow Tags to Expand](api-reference-settings.md#allow-tags-to-expand)) has no effect, since only one endpoint is ever on screen.
-
-## Allow Tags to Expand
-
-If your API Reference is dense, loading thousands of items could be slow. To optimise for performance, you can turn on the **Expandable** toggle to allow tags to expand. By allowing tags to expand, you can load an API Reference of any size without performance hit.
-
-When tags are allowed to expand, only the first tag opens. Every other tag shows its description alongside a table of the operations available under it, and a **Show** button to expand its operations.
-
-{% image url="../../../assets/api-tags-expandable.png" /%}
 
 ## Allow Index to Collapse
 

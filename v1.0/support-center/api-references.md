@@ -39,6 +39,10 @@ Every operation shows the following:
 
 {% image url="../../assets/api-reference-endpoint.png" /%}
 
+### Overview and Endpoint Pages
+
+An API reference opens on an overview: its title, description, servers and authentication, then each tag with its description and links to its endpoints. Each endpoint has a page and an address of its own, such as `/api/get-page`, so you can share it and search engines can list it. Links to an endpoint in the older `/api#get-page` form keep working.
+
 You can directly link to the API references from the documentation by following the steps in [page linking](writing-documentation/page-linking.md).
 
 {% image url="../../assets/api-reference-responses.png" /%}

@@ -2,7 +2,7 @@
 type: page
 title: Configure DNS
 listed: true
-description: Add the CNAME record that makes your custom domain serve your DeveloperHub docs, and where to get help with your DNS.
+description: Add the DNS records your custom domain needs, check them in Project Settings, and set up verification and CAA records.
 index_title: Configure DNS
 hidden: false
 keywords: 
@@ -19,7 +19,15 @@ After completing these steps, you should be able to access your %product% docume
 
 ## How to configure DNS?
 
-You need access to your DNS configuration. If you are not sure who might have access, then it is most likely it is your IT Admin. The only configuration needed is to setup a CNAME record that matches the host `you.developerhub.io` to the custom domain that you set up. To summarise, the DNS CNAME record should match:
+You need access to your DNS configuration. If you are not sure who has it, then it is most likely your IT admin.
+
+1. Open Project Settings → **Hosting & Domain**.
+2. Check that **Subdomain** is filled in. If it is empty, enter one, such as `hooli`. Your DNS record leads to it, but readers still see your custom domain.
+3. Enter your **Custom domain**, such as `box.hooli.com`, then click **Save changes** in the top menu.
+4. The **DNS records** card now lists each record your domain needs. Add them all at your DNS provider, using the copy buttons for the **Name** and **Value**.
+5. Click **Check again** to see whether we can find them.
+
+Every custom domain needs a CNAME record that leads it to your docs:
 
 {% table layout="auto" %}
 {% row %}
@@ -35,26 +43,53 @@ Value
 {% /row %}
 {% row %}
 {% cell %}
-The custom domain you set e.g. `developers.xyz.com`
+Your custom domain, e.g. `box.hooli.com`
 {% /cell %}
 {% cell %}
 `CNAME`
 {% /cell %}
 {% cell %}
-`you.developerhub.io`
+Your project's own subdomain, e.g. `hooli.developerhub.io`
 {% /cell %}
 {% /row %}
 {% /table %}
+
+{% callout type="warning" title="Use the value in your settings" %}
+The names above are examples. Copy the value from the **DNS records** card, as it is different for each project.
+{% /callout %}
 
 {% callout title="Info" %}
 DNS configuration might take a few minutes up to a few hours, depending on your DNS provider, to be effective.
 {% /callout %}
 
-{% callout type="warning" title="Warning" %}
-Ensure that your domain's CAA record does not deny `letsencrypt.org` to issue certificates.
+### Record Status
 
-You can check it using [NS Lookup](https://www.nslookup.io/domains/developerhub.io/dns-records/caa/). It should either note that your domain does not have a CAA record, or it must list `letsencrypt.org`. Otherwise, we are unable to issue an SSL certificate to enable HTTPS.
-{% /callout %}
+Each record in the card has a status:
+
+- **Found**: the record is right.
+- **Works**: your domain reaches your docs, but not through the exact record shown. The note under the record says whether to change it.
+- **Not found**: add the record.
+- **Different value**: the record exists with another value. Change it to the one shown.
+
+## Verification Record
+
+If your domain goes through a CDN of your own, such as Cloudflare's proxy, the card can list a second CNAME record, **Proves the domain is yours**. You must add this record to verify your domain and get an SSL certificate.
+
+- In Cloudflare, set this record to **DNS only**.
+- Keep the record after your domain is verified. It is checked again each time the certificate is renewed.
+
+Most custom domains do not need it. If the card does not list it, there is nothing to add.
+
+## CAA Records
+
+CAA records say who may issue SSL certificates for your domain. If your domain has none, there is nothing to do. If it has any, they must allow both of our issuers:
+
+- `letsencrypt.org`
+- `amazon.com`
+
+Where one is left out, the **DNS records** card shows the CAA record to add. Without it, we cannot issue the SSL certificate your docs need for HTTPS.
+
+## Root Domains
 
 {% accordion-group %}
 {% accordion title="Can I use a root domain?" %}

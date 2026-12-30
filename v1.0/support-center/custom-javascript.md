@@ -141,7 +141,7 @@ To listen to when a project loads, which is also when most elements of the page 
 If you are aiming at modifying the top navigation, then you should use this event.
 
 {% callout type="warning" title="Use `onprojectloaded` instead of `document.onload`." %}
-Because %product% is a single page application, `document.onload` has no effect in Custom HEAD tags. All Custom HEAD tags are actually loaded after `document.onload` is called. Use `onprojectloaded` whenever you need to use `document.onload`.
+Because %product% is a single page application, `document.onload` has no effect in Custom HEAD tags. Scripts in Custom HEAD tags run after `document.onload` is called. Use `onprojectloaded` whenever you need to use `document.onload`.
 {% /callout %}
 
 ### Section Changes

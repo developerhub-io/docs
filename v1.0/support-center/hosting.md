@@ -2,7 +2,7 @@
 type: page
 title: Hosting
 listed: true
-description: Host your docs on a DeveloperHub subdomain, your own custom domain or under your existing website, and serve several projects from one site.
+description: Host your docs on a DeveloperHub subdomain, a custom domain or under your website, and see how pages are rendered and delivered.
 index_title: Hosting
 hidden: false
 keywords: 
@@ -21,6 +21,20 @@ You can also host multiple projects on the same site.
 
 {% callout type="warning" title="Changing hosting settings" %}
 If you modify hosting settings after your docs have already been published, then make sure that you are able to redirect any external links to your new docs. Also, redirecting helps to keep your SEO ranking unaffected.
+{% /callout %}
+
+## How Your Docs Are Served
+
+%product% renders your docs pages on its servers and delivers them through a content delivery network (CDN) with locations around the world:
+
+- **Readers** see a page's text as soon as it arrives, before any JavaScript runs, from a location near them.
+- **Search engines and AI crawlers** get the same complete page as readers, without having to run JavaScript. See [SEO](seo.md#optimised-for-seo).
+- **What you publish** reaches both, usually within seconds.
+
+When you [host under an existing website](hosting.md#hosting-under-an-existing-website), readers go through your own server first, so its speed counts too.
+
+{% callout title="Rolling out" %}
+We are moving docs sites to server rendering and the CDN in stages, so yours may not be there yet. We move it for you, and your URLs stay the same. A few custom domains need one more DNS record first: see [Verification Record](hosting/configure-dns.md#verification-record).
 {% /callout %}
 
 ## Which Hosting Option is Better?
@@ -61,7 +75,7 @@ If you already have a website, for example `pied-piper.com` and you would like t
   3. Edit Custom domain. Enter the host where the existing website lives, such as `pied-piper.com` or `support.pied-piper.com`.
   4. Click **Save changes** in the top menu.
 - On your server:
-  - Set up a reverse proxy to `you.developerhub.io`, such as with nginx. Here is an example configuration:
+  - Set up a reverse proxy to `you.developerhub.io`, such as with nginx. Use this name as it is, not your project's own subdomain. Here is an example configuration:
 
 ```bash {% title="docs.conf" %}
 server {
@@ -94,7 +108,7 @@ You may also use the approach above to set up your own custom redirection rules 
 
 ### Setting up your application firewall when hosting under an existing website
 
-When you are hosting under an existing website and you have an application firewall running, whitelist the `DeveloperHub.io SSR` user agent for all URLs in the docs site. This ensures that we can serve the pages to search indexing robots for SEO purposes. See [SEO troubleshooting](seo.md#getting-a-403-or-bad-result).
+Until your site moves to [server rendering](hosting.md#how-your-docs-are-served), we open your pages through your website to render them for search engines. If you have an application firewall running, whitelist the `DeveloperHub.io SSR` user agent for all URLs in the docs site. See [SEO troubleshooting](seo.md#getting-a-403-or-an-unexpected-bot-result).
 
 ## Hosting Multiple Projects under One Site
 
@@ -120,6 +134,8 @@ When multiple projects are hosted under a subdomain or a domain, {% icon classes
 ## Performance Troubleshooting
 
 If your docs site is loading slow, then you might want to check any middleware (such as Cloudflare) that you are using to serve the domain. Also, if you are using reverse proxy then ensure that your servers are performant. Furthermore, if you are using any middleware, ensure that the middleware is passing the query string to our servers, otherwise some functionality might not work.
+
+If you have a CDN of your own in front of your docs, set it to pass docs pages through without storing them. We clear our CDN when you publish, but we cannot clear yours, so readers could keep getting old pages.
 
 Our own docs load in under 200ms from Europe. Our largest docs load in under 1s from San Fransisco.
 

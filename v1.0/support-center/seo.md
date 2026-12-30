@@ -18,10 +18,12 @@ Search is one of the main ways readers discover documentation. %product% is buil
 - Clean, stable URLs
 - Semantic structure and headings
 - Canonical URL support to reduce duplication (especially with versioning)
-- Bot-friendly rendering for indexing and SEO tooling
+- Pages rendered on our servers, so search engines, AI crawlers and SEO tools get the full text, title and description without running JavaScript
+- The same page for crawlers and readers, up to date with what you last published, usually within seconds
+- Fast delivery through a [content delivery network](hosting.md#how-your-docs-are-served)
 
-{% callout title="Info" %}
-We cache bot-rendered pages every 7 days for fast serving to search engines and SEO software.
+{% callout title="Rolling out" %}
+We are moving docs sites to server rendering in stages, and there is nothing you need to change in your docs. Until yours moves, crawlers get a separately rendered copy of each page, which can be up to 7 days old.
 {% /callout %}
 
 Our pages typically score highly on Google Lighthouse SEO audits:
@@ -135,38 +137,24 @@ The download is a zip of spreadsheets: one for each project listing its pages, a
 
 ## Troubleshooting
 
-### SEO Software Suite Shows That All Pages Are Empty
+### SEO Software or the Page Source Shows an Empty Page
 
-%product% renders pages differently for readers vs bots. Bots include indexing spiders, site verification bots, SEO software spiders, and AI agents.
+A public page's source has its full text in it. If yours does not, your site has not moved to [server rendering](hosting.md#how-your-docs-are-served) yet, and its text is added by JavaScript in the reader's browser. Search engines, AI crawlers and common SEO tools are recognised and get a rendered copy instead.
 
-To view how a bot sees a page, add `?_escaped_fragment_=` to the end of the URL.
+To see that copy, add `?_escaped_fragment_=` to the end of the URL, for example `https://docs.developerhub.io/support-center/getting-started?_escaped_fragment_=`.
 
-Example:
+If your SEO software is not recognised, configure it to use a known spider user agent such as `googlebot`, or [contact us](contact-us.md) to add support.
 
-- Reader URL: `https://docs.developerhub.io/support-center/getting-started`
-- Bot URL: `https://docs.developerhub.io/support-center/getting-started?_escaped_fragment_=`.
+### Content Added by a Script Is Missing for Crawlers
 
-This does not harm SEO. It ensures crawlers receive a fully rendered HTML snapshot.
+Scripts in your [Custom HEAD Tags](custom-javascript.md) run in the reader's browser, so what they add to a page is not in its source. Write anything you want indexed in the page itself.
 
-We support major search engines and common SEO tools. If your SEO software appears unsupported, configure it to use a known spider user agent such as `googlebot`, or [contact us](contact-us.md) to add support.
+### Search Engine Reports 404s or an Old Page
 
-### When I Inspect the Page Source, the Page Is Empty
+If you use middleware (for example Cloudflare) in front of the docs site, it may change or store what we send. Configure it to pass docs pages through without storing them, or disable it for the docs site.
 
-See the troubleshooting tip above. To view rendered content, either:
-
-- Use your browser DevTools and inspect the DOM in the Elements tab, or
-- Append `?_escaped_fragment_=` to the URL and then view source.
-
-### Search Engine Reports 404s
-
-If you use middleware (for example Cloudflare) in front of the docs site, it may interfere with serving bot-rendered pages. Disable the middleware for the docs site if possible, or configure it to preserve bot rendering behaviour.
+The same address also answers [AI assistants with markdown](ai-features/llms-txt.md#markdown-for-llms), so middleware that stores pages could give a reader the wrong version.
 
 ### Getting a 403 or an Unexpected Bot Result
 
-If you use a firewall, it may block our SEO renderer. Whitelist the user agent `DeveloperHub.io SSR`.
-
-### Search Engine Shows "Unable to Load Project"
-
-This can happen when the docs are cached by middleware without varying by user agent. %product% serves different responses depending on whether the user agent is a reader or a bot.
-
-Configure caching to vary by user agent, or disable caching for the docs site.
+If you use a firewall, it may block our SEO renderer until your site moves to server rendering. Whitelist the user agent `DeveloperHub.io SSR`.
